@@ -1,0 +1,12 @@
+# Local captures of tabuladesk.com pages, scripts and API payloads. Never commit.
+local/
+recon/
+# Downloaded raw data
+data/cache/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Secrets
+.secrets/
+.env
