@@ -1,0 +1,88 @@
+{
+ "as_of": "2026-12-10",
+ "close": 7046.57,
+ "oscillator": "dma20_5y",
+ "osc": -1.689,
+ "tactical": "NEUTRAL",
+ "trend": "Bearish",
+ "status_label": "NEUTRAL / BEARISH",
+ "dma50": 7521.68,
+ "dma200": 7373.26,
+ "slope200_20d": 39.0,
+ "vs50_pct": -6.32,
+ "vs200_pct": -4.43,
+ "bound_crossings": [
+  {
+   "date": "2026-11-20",
+   "side": "oversold",
+   "close": 6910.39,
+   "osc": -3.93
+  },
+  {
+   "date": "2026-04-15",
+   "side": "overbought",
+   "close": 7022.95,
+   "osc": 3.07
+  },
+  {
+   "date": "2025-05-13",
+   "side": "overbought",
+   "close": 5886.55,
+   "osc": 3.03
+  },
+  {
+   "date": "2025-04-04",
+   "side": "oversold",
+   "close": 5074.08,
+   "osc": -4.57
+  },
+  {
+   "date": "2022-09-30",
+   "side": "oversold",
+   "close": 3585.62,
+   "osc": -3.32
+  },
+  {
+   "date": "2022-09-23",
+   "side": "oversold",
+   "close": 3693.23,
+   "osc": -3.02
+  },
+  {
+   "date": "2022-07-29",
+   "side": "overbought",
+   "close": 4130.29,
+   "osc": 3.05
+  },
+  {
+   "date": "2022-06-16",
+   "side": "oversold",
+   "close": 3666.77,
+   "osc": -4.46
+  },
+  {
+   "date": "2022-06-13",
+   "side": "oversold",
+   "close": 3749.63,
+   "osc": -3.85
+  },
+  {
+   "date": "2022-05-09",
+   "side": "oversold",
+   "close": 3991.24,
+   "osc": -3.97
+  },
+  {
+   "date": "2022-04-29",
+   "side": "oversold",
+   "close": 4131.93,
+   "osc": -3.54
+  },
+  {
+   "date": "2022-04-26",
+   "side": "oversold",
+   "close": 4175.2,
+   "osc": -3.7
+  }
+ ]
+}

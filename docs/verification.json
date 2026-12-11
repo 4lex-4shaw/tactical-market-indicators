@@ -1,0 +1,725 @@
+{
+ "vvix-vix": {
+  "checked_at": "2026-12-11 10:44 ET",
+  "result": {
+   "pivot_algorithm_on_page_series": "6 of 6 parameter sets identical",
+   "pivot_markers_on_cboe_data": [
+    {
+     "case": "1Y/2D/0.15",
+     "page": 73,
+     "replica": 70,
+     "common": 67,
+     "match_pct": 88.16
+    },
+    {
+     "case": "3M/2D/0.15",
+     "page": 17,
+     "replica": 15,
+     "common": 15,
+     "match_pct": 88.24
+    },
+    {
+     "case": "6M/2D/0.15",
+     "page": 35,
+     "replica": 32,
+     "common": 31,
+     "match_pct": 86.11
+    },
+    {
+     "case": "2Y/2D/0.15",
+     "page": 116,
+     "replica": 111,
+     "common": 103,
+     "match_pct": 83.06
+    },
+    {
+     "case": "1Y/1D/0.08",
+     "page": 94,
+     "replica": 95,
+     "common": 89,
+     "match_pct": 89.0
+    },
+    {
+     "case": "1Y/5D/0.25",
+     "page": 30,
+     "replica": 30,
+     "common": 29,
+     "match_pct": 93.55
+    }
+   ],
+   "daily_vvix_match": "500 of 500 days",
+   "daily_vix_match": "482 of 500 days",
+   "intraday_markers": {
+    "page": [
+     [
+      "Intraday Peak",
+      [
+       "2026-12-11 09:30"
+      ]
+     ],
+     [
+      "Intraday Trough",
+      [
+       "2026-12-10 15:55",
+       "2026-12-11 09:55"
+      ]
+     ]
+    ],
+    "replica": [
+     {
+      "time": "12-10 15:55",
+      "kind": "trough",
+      "ratio": 4.3908
+     },
+     {
+      "time": "12-11 09:30",
+      "kind": "peak",
+      "ratio": 4.6116
+     },
+     {
+      "time": "12-11 09:55",
+      "kind": "trough",
+      "ratio": 4.4522
+     }
+    ]
+   },
+   "intraday_5m_match": "89 of 93 bars (VIX and VVIX within 0.01)",
+   "latest_close": {
+    "page": {
+     "date": "2026-12-10",
+     "vix": 26.23,
+     "vvix": 115.52
+    },
+    "replica": {
+     "date": "2026-12-10",
+     "vix": 26.23,
+     "vvix": 115.52
+    }
+   },
+   "page_live_headline": {
+    "ratio": 4.56,
+    "source": "Cached Daily Close",
+    "at": "2026-12-11 EOD"
+   }
+  }
+ },
+ "vix-oas-residual": {
+  "checked_at": "2026-12-11 10:45 ET",
+  "result": {
+   "residual_series": "500 of 501 common days within 0.0015 (page has 511 days from 2024-11-26, replica has 501 from 2024-12-11)",
+   "residual_mismatch_days": [
+    "2026-12-10"
+   ],
+   "bands_on_page_series": {
+    "page": [
+     8.653,
+     -4.24
+    ],
+    "replica_formula": [
+     8.652,
+     -4.24
+    ]
+   },
+   "signal_logic_on_page_series": "8 of 8 signals identical",
+   "signals_on_replica_data": {
+    "page": [
+     [
+      "2024-12-18",
+      "bull"
+     ],
+     [
+      "2025-03-06",
+      "bull"
+     ],
+     [
+      "2025-04-04",
+      "bull"
+     ],
+     [
+      "2026-03-06",
+      "bull"
+     ],
+     [
+      "2026-09-25",
+      "bear"
+     ],
+     [
+      "2026-10-29",
+      "bear"
+     ],
+     [
+      "2026-11-20",
+      "bull"
+     ],
+     [
+      "2026-12-01",
+      "bear"
+     ]
+    ],
+    "replica": [
+     [
+      "2024-12-18",
+      "bull"
+     ],
+     [
+      "2025-03-06",
+      "bull"
+     ],
+     [
+      "2025-04-04",
+      "bull"
+     ],
+     [
+      "2026-03-06",
+      "bull"
+     ],
+     [
+      "2026-09-25",
+      "bear"
+     ],
+     [
+      "2026-10-29",
+      "bear"
+     ],
+     [
+      "2026-11-20",
+      "bull"
+     ],
+     [
+      "2026-12-01",
+      "bear"
+     ]
+    ],
+    "common": 8,
+    "match_pct": 100.0
+   },
+   "kpis": {
+    "page": {
+     "Current Residual": [
+      "+1.22",
+      "65th pct \u00b7 \u03b2=9.23"
+     ],
+     "Bull (\u226598th) 63d Fwd": [
+      "+8.5%",
+      "W/L: 75% (3/1) \u00b7 Avg: +11.9%/-1.8%"
+     ],
+     "Bear (\u22645th) 63d Fwd": [
+      "N/A",
+      "No mature signals"
+     ],
+     "Full-History HAC T-Stat": [
+      "3.56",
+      "Corr: 39.3% (n=448)"
+     ]
+    },
+    "replica": {
+     "residual": 0.199,
+     "percentile": 45.5,
+     "beta": 9.24,
+     "hac_t": 3.2,
+     "corr": 37.2,
+     "n": 438,
+     "bull": {
+      "n": 4,
+      "avg": 8.49,
+      "wins": 3,
+      "losses": 1,
+      "avg_win": 11.91,
+      "avg_loss": -1.78
+     },
+     "bear": null,
+     "bands": [
+      8.667,
+      -4.275
+     ]
+    }
+   }
+  }
+ },
+ "spx-oscillator": {
+  "checked_at": "2026-12-11 10:45 ET",
+  "result": {
+   "dma20_5y": {
+    "match": "5499 of 7012 days within 0.0015",
+    "match_pct": 78.42,
+    "last_mismatch": "2006-11-22",
+    "page_first": "1999-01-27"
+   },
+   "50-DMA": "7012 of 7012 days within 0.01",
+   "200-DMA": "7012 of 7012 days within 0.01",
+   "S&P 500": "7012 of 7012 days within 0.01",
+   "page_kpis": {
+    "Trend Regime": [
+     "Bearish",
+     "200-DMA 20d slope: +39.0 pts"
+    ],
+    "Tactical Oscillator": [
+     "-1.69\u03c3",
+     "NEUTRAL \u00b7 SPX 20-DMA (5Y MAD)"
+    ],
+    "vs. 50-DMA": [
+     "-6.32%",
+     "50-DMA: 7,521.68"
+    ],
+    "vs. 200-DMA": [
+     "-4.43%",
+     "200-DMA: 7,373.26"
+    ]
+   },
+   "roc5_z": {
+    "match": "7314 of 7314 days within 0.0015",
+    "match_pct": 100.0,
+    "last_mismatch": null,
+    "page_first": "1997-11-12"
+   },
+   "replica_latest": {
+    "trend": "Bearish",
+    "osc": -1.689,
+    "slope": 39.0,
+    "vs50": -6.32,
+    "vs200": -4.43,
+    "as_of": "2026-12-10"
+   }
+  }
+ },
+ "momentum": {
+  "checked_at": "2026-12-11 10:45 ET",
+  "result": {
+   "SMH": {
+    "SMH": "252 of 252",
+    "PPO (12,26)": "252 of 252",
+    "Signal (9)": "252 of 252",
+    "20-DMA": "252 of 252",
+    "65-DMA": "252 of 252",
+    "200-DMA": "252 of 252",
+    "Rel PPO vs SPX": "252 of 252",
+    "z-score": "1255 of 1255 within 0.0015",
+    "page_kpis": [
+     [
+      "Trend Regime",
+      "Bearish",
+      "20D: -7.5% \u00b7 65D: -21.5% \u00b7 200D: -21.6%"
+     ],
+     [
+      "Momentum Z (SMH)",
+      "-2.15\u03c3",
+      "Improving (\u25b2 7d) \u00b7 1th pct \u00b7 PPO -4.67%"
+     ],
+     [
+      "Rel. PPO vs SPX",
+      "-3.44%",
+      "65D Range Pos: 6%"
+     ],
+     [
+      "1M / 3M Return",
+      "-14.5% / -27.3%",
+      "Latest: 413.49"
+     ]
+    ],
+    "replica_latest": {
+     "z": -2.15,
+     "ppo": -4.67,
+     "trend": "Bearish",
+     "quadrant": "Improving",
+     "days": 7,
+     "rel": -3.44,
+     "range65": 6,
+     "ret21": -14.5,
+     "ret63": -27.3
+    },
+    "extreme_stats": {
+     "page": [
+      {
+       "label": "Stretched High",
+       "threshold_text": "Z \u2265 +2.0\u03c3",
+       "tone": "bear",
+       "total_events": 2,
+       "mature_21d": 2,
+       "pending_21d": 0,
+       "avg_21d_pct": 10.17,
+       "median_21d_pct": 10.17,
+       "pos_rate_21d_pct": 100.0,
+       "mature_63d": 2,
+       "pending_63d": 0,
+       "avg_63d_pct": -1.03,
+       "median_63d_pct": -1.03,
+       "pos_rate_63d_pct": 50.0
+      },
+      {
+       "label": "Stretched Low",
+       "threshold_text": "Z \u2264 \u22122.0\u03c3",
+       "tone": "bull",
+       "total_events": 6,
+       "mature_21d": 5,
+       "pending_21d": 1,
+       "avg_21d_pct": 6.26,
+       "median_21d_pct": 3.13,
+       "pos_rate_21d_pct": 80.0,
+       "mature_63d": 4,
+       "pending_63d": 2,
+       "avg_63d_pct": 28.12,
+       "median_63d_pct": 22.41,
+       "pos_rate_63d_pct": 100.0
+      }
+     ],
+     "replica": [
+      {
+       "label": "Stretched High",
+       "events": 2,
+       "mature_21d": 2,
+       "pending_21d": 0,
+       "avg_21d_pct": 10.17,
+       "median_21d_pct": 10.17,
+       "pos_rate_21d_pct": 100.0,
+       "mature_63d": 2,
+       "pending_63d": 0,
+       "avg_63d_pct": -1.03,
+       "median_63d_pct": -1.03,
+       "pos_rate_63d_pct": 50.0
+      },
+      {
+       "label": "Stretched Low",
+       "events": 5,
+       "mature_21d": 4,
+       "pending_21d": 1,
+       "avg_21d_pct": 3.93,
+       "median_21d_pct": 2.67,
+       "pos_rate_21d_pct": 75.0,
+       "mature_63d": 3,
+       "pending_63d": 2,
+       "avg_63d_pct": 26.66,
+       "median_63d_pct": 12.33,
+       "pos_rate_63d_pct": 100.0
+      }
+     ]
+    }
+   },
+   "SMH/XLV": {
+    "SMH/XLV": "252 of 252",
+    "PPO (12,26)": "252 of 252",
+    "Signal (9)": "252 of 252",
+    "20-DMA": "252 of 252",
+    "65-DMA": "252 of 252",
+    "200-DMA": "252 of 252",
+    "z-score": "1255 of 1255 within 0.0015",
+    "page_kpis": [
+     [
+      "Trend Regime",
+      "Bearish",
+      "20D: -5.6% \u00b7 65D: -22.9% \u00b7 200D: -29.8%"
+     ],
+     [
+      "Momentum Z (SMH/XLV)",
+      "-2.19\u03c3",
+      "Improving (\u25b2 8d) \u00b7 1th pct \u00b7 PPO -5.06%"
+     ],
+     [
+      "65D Range Position",
+      "3%",
+      "Within trailing quarterly H/L"
+     ],
+     [
+      "1M / 3M Return",
+      "-10.1% / -33.3%",
+      "Latest: 2.30"
+     ]
+    ],
+    "replica_latest": {
+     "z": -2.19,
+     "ppo": -5.06,
+     "trend": "Bearish",
+     "quadrant": "Improving",
+     "days": 8,
+     "rel": null,
+     "range65": 3,
+     "ret21": -10.1,
+     "ret63": -33.3
+    },
+    "extreme_stats": {
+     "page": [
+      {
+       "label": "Stretched High",
+       "threshold_text": "Z \u2265 +2.0\u03c3",
+       "tone": "bear",
+       "total_events": 3,
+       "mature_21d": 3,
+       "pending_21d": 0,
+       "avg_21d_pct": 0.85,
+       "median_21d_pct": 2.45,
+       "pos_rate_21d_pct": 66.67,
+       "mature_63d": 3,
+       "pending_63d": 0,
+       "avg_63d_pct": -2.81,
+       "median_63d_pct": 4.31,
+       "pos_rate_63d_pct": 66.67
+      },
+      {
+       "label": "Stretched Low",
+       "threshold_text": "Z \u2264 \u22122.0\u03c3",
+       "tone": "bull",
+       "total_events": 4,
+       "mature_21d": 3,
+       "pending_21d": 1,
+       "avg_21d_pct": -0.4,
+       "median_21d_pct": -1.27,
+       "pos_rate_21d_pct": 33.33,
+       "mature_63d": 2,
+       "pending_63d": 2,
+       "avg_63d_pct": 7.94,
+       "median_63d_pct": 7.94,
+       "pos_rate_63d_pct": 100.0
+      }
+     ],
+     "replica": [
+      {
+       "label": "Stretched High",
+       "events": 3,
+       "mature_21d": 3,
+       "pending_21d": 0,
+       "avg_21d_pct": 0.85,
+       "median_21d_pct": 2.45,
+       "pos_rate_21d_pct": 66.7,
+       "mature_63d": 3,
+       "pending_63d": 0,
+       "avg_63d_pct": -2.81,
+       "median_63d_pct": 4.31,
+       "pos_rate_63d_pct": 66.7
+      },
+      {
+       "label": "Stretched Low",
+       "events": 4,
+       "mature_21d": 3,
+       "pending_21d": 1,
+       "avg_21d_pct": -0.4,
+       "median_21d_pct": -1.27,
+       "pos_rate_21d_pct": 33.3,
+       "mature_63d": 2,
+       "pending_63d": 2,
+       "avg_63d_pct": 7.94,
+       "median_63d_pct": 7.94,
+       "pos_rate_63d_pct": 100.0
+      }
+     ]
+    }
+   }
+  }
+ },
+ "scanner": {
+  "checked_at": "2026-12-11 10:45 ET",
+  "result": {
+   "macro_etfs": {
+    "page_as_of": "2026-12-10",
+    "compared_with": "local snapshot of the live endpoint taken while it showed the 2026-12-10 close",
+    "rows_fully_matching": "48 of 49",
+    "field_match_pct": 99.85,
+    "mismatched_rows": [
+     [
+      "SPY",
+      {
+       "z_score": [
+        -1.35,
+        -1.35
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ]
+    ],
+    "page_counts": {
+     "total": 49,
+     "peaked": 0,
+     "bottoming": 11,
+     "fresh_turns": 20,
+     "stretched": 1,
+     "mid_move": 17
+    }
+   },
+   "ratios": {
+    "page_as_of": "2026-12-10",
+    "compared_with": "local snapshot of the live endpoint taken while it showed the 2026-12-10 close",
+    "rows_fully_matching": "15 of 16",
+    "field_match_pct": 95.19,
+    "mismatched_rows": [
+     [
+      "RTY/NDX",
+      {
+       "z_score": [
+        1.02,
+        1.15
+       ],
+       "days_since_cross": [
+        9,
+        8
+       ]
+      }
+     ]
+    ],
+    "page_counts": {
+     "total": 16,
+     "peaked": 2,
+     "bottoming": 3,
+     "fresh_turns": 3,
+     "stretched": 2,
+     "mid_move": 6
+    }
+   }
+  }
+ },
+ "cta": {
+  "checked_at": "2026-12-11 10:45 ET",
+  "result": {
+   "page_as_of": "2026-12-10",
+   "compared_with": "local snapshot of the live endpoint for 2026-12-10",
+   "funds": {
+    "DBMF": {
+     "roots_matching": "10 of 10",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 5300000000.0,
+     "nav_replica": 5300000000.0
+    },
+    "HFMF": {
+     "roots_matching": "34 of 34",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 23859360.0,
+     "nav_replica": 23859360.0
+    },
+    "RSST": {
+     "roots_matching": "33 of 33",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 518509437.5,
+     "nav_replica": 518509437.5
+    },
+    "AHLT": {
+     "roots_matching": "25 of 25",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 175239622.63,
+     "nav_replica": 175239628.81
+    },
+    "ASMF": {
+     "roots_matching": "20 of 20",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 52762525.22,
+     "nav_replica": 52762525.22
+    },
+    "CTA": {
+     "roots_matching": "8 of 8",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 949809707.38,
+     "nav_replica": 949809707.38
+    },
+    "KMLM": {
+     "roots_matching": "22 of 22",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 472133081.0,
+     "nav_replica": 472133081.0
+    }
+   },
+   "history_points_matching": "323 of 349",
+   "history_match_pct": 92.55,
+   "history_mismatch_examples": [
+    [
+     "2026-12-04",
+     "CTA",
+     "ZN",
+     -100.5,
+     -100.43
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6A",
+     -87.9,
+     -19.37
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6B",
+     -136.16,
+     -30.0
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6C",
+     -183.62,
+     -40.46
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6E",
+     -243.72,
+     -53.7
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6J",
+     -149.36,
+     -32.91
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "6S",
+     -28.76,
+     -6.34
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "BZ",
+     17.16,
+     3.78
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "CL",
+     14.55,
+     3.21
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "ES",
+     -2.86,
+     -0.63
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "FDAX",
+     20.26,
+     4.46
+    ],
+    [
+     "2026-12-08",
+     "AHLT",
+     "FGBL",
+     -97.47,
+     -21.48
+    ]
+   ],
+   "all_funds_roots_matching": "152 of 152",
+   "match_pct": 100.0
+  }
+ }
+}

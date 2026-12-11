@@ -1,0 +1,69 @@
+{
+ "query": "SMH",
+ "as_of": "2026-12-10",
+ "history_start": "2014-11-13",
+ "trading_days": 3036,
+ "close": 413.489990234375,
+ "z": -2.1545750559439263,
+ "dz5": -0.18496800610731112,
+ "zpk10": -1.9599847721971784,
+ "ztr10": -2.805391510742061,
+ "z_pct": 1.5139442231075697,
+ "ppo": -4.669593564666467,
+ "signal": -4.7447864339382715,
+ "hist": 0.07519286927180424,
+ "days_since_cross": 7,
+ "cross_dir": "bull",
+ "quadrant": "Improving",
+ "trend": "Bearish",
+ "ret5": -11.867771085062262,
+ "ret21": -14.502825287987042,
+ "ret63": -27.27033420807069,
+ "vs20": -7.540291415842704,
+ "vs65": -21.483684650648694,
+ "vs200": -21.550505072310955,
+ "range65_pos": 5.743239451508456,
+ "rel_spx_ppo": -3.443859847509603,
+ "stage": "bottoming",
+ "extreme_stats": [
+  {
+   "label": "Stretched High",
+   "events": 2,
+   "dates": [
+    "2026-04-27",
+    "2026-05-27"
+   ],
+   "mature_21d": 2,
+   "pending_21d": 0,
+   "avg_21d_pct": 10.17,
+   "median_21d_pct": 10.17,
+   "pos_rate_21d_pct": 100.0,
+   "mature_63d": 2,
+   "pending_63d": 0,
+   "avg_63d_pct": -1.03,
+   "median_63d_pct": -1.03,
+   "pos_rate_63d_pct": 50.0
+  },
+  {
+   "label": "Stretched Low",
+   "events": 5,
+   "dates": [
+    "2022-09-30",
+    "2024-08-06",
+    "2025-04-04",
+    "2026-11-06",
+    "2026-12-08"
+   ],
+   "mature_21d": 4,
+   "pending_21d": 1,
+   "avg_21d_pct": 3.93,
+   "median_21d_pct": 2.67,
+   "pos_rate_21d_pct": 75.0,
+   "mature_63d": 3,
+   "pending_63d": 2,
+   "avg_63d_pct": 26.66,
+   "median_63d_pct": 12.33,
+   "pos_rate_63d_pct": 100.0
+  }
+ ]
+}

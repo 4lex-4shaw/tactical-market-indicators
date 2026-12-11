@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Momentum Study</title><style>
+body{font-family:Inter,Arial,sans-serif;background:#FAFAFA;color:#171D1C;margin:0;padding:18px 28px;max-width:1500px}
+a{color:#143A42}h1{margin:4px 0;font-size:22px}.sub{color:#646F6C;font-size:13px;margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+.kpi{background:#fff;border:1px solid #D2D8D4;padding:10px}.kpi .l{font-size:10.5px;color:#646F6C;text-transform:uppercase}
+.kpi .v{font-size:20px;font-weight:600;font-family:monospace}.kpi .s{font-size:11px;color:#646F6C}
+.bear{color:#A6382E}.bull{color:#196B52}.accent{color:#D9822B}.neutral{color:#171D1C}
+.panel{background:#fff;border:1px solid #D2D8D4;margin:14px 0;padding:10px}.panel h3{margin:2px 0 8px;font-size:13px;letter-spacing:.04em}
+table{border-collapse:collapse;width:100%;font-size:12px;font-family:monospace}th,td{padding:4px 8px;border-bottom:1px solid #E4E9E6;text-align:left}
+th{color:#646F6C}td.n,th.n{text-align:right}.meth{font-size:12.5px;line-height:1.55;color:#343C3B}
+.nav{font-size:12px;margin-bottom:6px}
+</style>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head><body>
+<div class="nav"><a href="../index.html">All indicators</a></div>
+<h1>Momentum Study</h1><div class="sub">Studies built by this replica. Edit QUERIES in indicators/momentum_study.py to add tickers or ratios.</div>
+<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -2.15, Bottoming / Turning, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -2.19, Bottoming / Turning, Bearish trend</li></ul></div>
+<div class="panel"><h3>METHODOLOGY</h3><div class="meth">Prices are Yahoo adjusted closes over the last 12 years. PPO(12,26) = (EMA12 - EMA26) / EMA26 x 100 with EMAs seeded on the first close
+(no bias adjustment). Signal is the 9-day EMA of PPO and the histogram is PPO minus Signal. A cross is a sign change of the histogram. Relative momentum is the
+PPO of the ticker's adjusted close divided by the S&amp;P 500 close. The z-score standardizes PPO over the last 5 calendar years with the sample mean and
+standard deviation of that window. Trend is Bullish when close &gt; 200-DMA, 65-DMA &gt; 200-DMA and the 200-DMA rose over 20 trading days, Bearish when close is
+below both the 65-DMA and 200-DMA or the 65-DMA is below the 200-DMA, and Neutral / Transition otherwise. The quadrant uses the signs of PPO and the histogram:
+Leading (+,+), Weakening (+,-), Improving (-,+), Lagging (-,-). +/-2 sigma events are days with z at or beyond 2 in absolute value, at least 21 trading days
+after the previous same-side event. Forward returns use the adjusted close 21 and 63 trading days later.</div></div>
+<div class="panel"><h3>MATCH AGAINST THE LIVE PAGE</h3><pre style="font-size:11.5px;white-space:pre-wrap">{
+ &quot;SMH&quot;: {
+  &quot;SMH&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;Rel PPO vs SPX&quot;: &quot;252 of 252&quot;,
+  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
+  &quot;page_kpis&quot;: [
+   [
+    &quot;Trend Regime&quot;,
+    &quot;Bearish&quot;,
+    &quot;20D: -7.5% \u00b7 65D: -21.5% \u00b7 200D: -21.6%&quot;
+   ],
+   [
+    &quot;Momentum Z (SMH)&quot;,
+    &quot;-2.15\u03c3&quot;,
+    &quot;Improving (\u25b2 7d) \u00b7 1th pct \u00b7 PPO -4.67%&quot;
+   ],
+   [
+    &quot;Rel. PPO vs SPX&quot;,
+    &quot;-3.44%&quot;,
+    &quot;65D Range Pos: 6%&quot;
+   ],
+   [
+    &quot;1M / 3M Return&quot;,
+    &quot;-14.5% / -27.3%&quot;,
+    &quot;Latest: 413.49&quot;
+   ]
+  ],
+  &quot;replica_latest&quot;: {
+   &quot;z&quot;: -2.15,
+   &quot;ppo&quot;: -4.67,
+   &quot;trend&quot;: &quot;Bearish&quot;,
+   &quot;quadrant&quot;: &quot;Improving&quot;,
+   &quot;days&quot;: 7,
+   &quot;rel&quot;: -3.44,
+   &quot;range65&quot;: 6,
+   &quot;ret21&quot;: -14.5,
+   &quot;ret63&quot;: -27.3
+  },
+  &quot;extreme_stats&quot;: {
+   &quot;page&quot;: [
+    {
+     &quot;label&quot;: &quot;Stretched High&quot;,
+     &quot;threshold_text&quot;: &quot;Z \u2265 +2.0\u03c3&quot;,
+     &quot;tone&quot;: &quot;bear&quot;,
+     &quot;total_events&quot;: 2,
+     &quot;mature_21d&quot;: 2,
+     &quot;pending_21d&quot;: 0,
+     &quot;avg_21d_pct&quot;: 10.17,
+     &quot;median_21d_pct&quot;: 10.17,
+     &quot;pos_rate_21d_pct&quot;: 100.0,
+     &quot;mature_63d&quot;: 2,
+     &quot;pending_63d&quot;: 0,
+     &quot;avg_63d_pct&quot;: -1.03,
+     &quot;median_63d_pct&quot;: -1.03,
+     &quot;pos_rate_63d_pct&quot;: 50.0
+    },
+    {
+     &quot;label&quot;: &quot;Stretched Low&quot;,
+     &quot;threshold_text&quot;: &quot;Z \u2264 \u22122.0\u03c3&quot;,
+     &quot;tone&quot;: &quot;bull&quot;,
+     &quot;total_events&quot;: 6,
+     &quot;mature_21d&quot;: 5,
+     &quot;pending_21d&quot;: 1,
+     &quot;avg_21d_pct&quot;: 6.26,
+     &quot;median_21d_pct&quot;: 3.13,
+     &quot;pos_rate_21d_pct&quot;: 80.0,
+     &quot;mature_63d&quot;: 4,
+     &quot;pending_63d&quot;: 2,
+     &quot;avg_63d_pct&quot;: 28.12,
+     &quot;median_63d_pct&quot;: 22.41,
+     &quot;pos_rate_63d_pct&quot;: 100.0
+    }
+   ],
+   &quot;replica&quot;: [
+    {
+     &quot;label&quot;: &quot;Stretched High&quot;,
+     &quot;events&quot;: 2,
+     &quot;mature_21d&quot;: 2,
+     &quot;pending_21d&quot;: 0,
+     &quot;avg_21d_pct&quot;: 10.17,
+     &quot;median_21d_pct&quot;: 10.17,
+     &quot;pos_rate_21d_pct&quot;: 100.0,
+     &quot;mature_63d&quot;: 2,
+     &quot;pending_63d&quot;: 0,
+     &quot;avg_63d_pct&quot;: -1.03,
+     &quot;median_63d_pct&quot;: -1.03,
+     &quot;pos_rate_63d_pct&quot;: 50.0
+    },
+    {
+     &quot;label&quot;: &quot;Stretched Low&quot;,
+     &quot;events&quot;: 5,
+     &quot;mature_21d&quot;: 4,
+     &quot;pending_21d&quot;: 1,
+     &quot;avg_21d_pct&quot;: 3.93,
+     &quot;median_21d_pct&quot;: 2.67,
+     &quot;pos_rate_21d_pct&quot;: 75.0,
+     &quot;mature_63d&quot;: 3,
+     &quot;pending_63d&quot;: 2,
+     &quot;avg_63d_pct&quot;: 26.66,
+     &quot;median_63d_pct&quot;: 12.33,
+     &quot;pos_rate_63d_pct&quot;: 100.0
+    }
+   ]
+  }
+ },
+ &quot;SMH/XLV&quot;: {
+  &quot;SMH/XLV&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
+  &quot;page_kpis&quot;: [
+   [
+    &quot;Trend Regime&quot;,
+    &quot;Bearish&quot;,
+    &quot;20D: -5.6% \u00b7 65D: -22.9% \u00b7 200D: -29.8%&quot;
+   ],
+   [
+    &quot;Momentum Z (SMH/XLV)&quot;,
+    &quot;-2.19\u03c3&quot;,
+    &quot;Improving (\u25b2 8d) \u00b7 1th pct \u00b7 PPO -5.06%&quot;
+   ],
+   [
+    &quot;65D Range Position&quot;,
+    &quot;3%&quot;,
+    &quot;Within trailing quarterly H/L&quot;
+   ],
+   [
+    &quot;1M / 3M Return&quot;,
+    &quot;-10.1% / -33.3%&quot;,
+    &quot;Latest: 2.30&quot;
+   ]
+  ],
+  &quot;replica_latest&quot;: {
+   &quot;z&quot;: -2.19,
+   &quot;ppo&quot;: -5.06,
+   &quot;trend&quot;: &quot;Bearish&quot;,
+   &quot;quadrant&quot;: &quot;Improving&quot;,
+   &quot;days&quot;: 8,
+   &quot;rel&quot;: null,
+   &quot;range65&quot;: 3,
+   &quot;ret21&quot;: -10.1,
+   &quot;ret63&quot;: -33.3
+  },
+  &quot;extreme_stats&quot;: {
+   &quot;page&quot;: [
+    {
+     &quot;label&quot;: &quot;Stretched High&quot;,
+     &quot;threshold_text&quot;: &quot;Z \u2265 +2.0\u03c3&quot;,
+     &quot;tone&quot;: &quot;bear&quot;,
+     &quot;total_events&quot;: 3,
+     &quot;mature_21d&quot;: 3,
+     &quot;pending_21d&quot;: 0,
+     &quot;avg_21d_pct&quot;: 0.85,
+     &quot;median_21d_pct&quot;: 2.45,
+     &quot;pos_rate_21d_pct&quot;: 66.67,
+     &quot;mature_63d&quot;: 3,
+     &quot;pending_63d&quot;: 0,
+     &quot;avg_63d_pct&quot;: -2.81,
+     &quot;median_63d_pct&quot;: 4.31,
+     &quot;pos_rate_63d_pct&quot;: 66.67
+    },
+    {
+     &quot;label&quot;: &quot;Stretched Low&quot;,
+     &quot;threshold_text&quot;: &quot;Z \u2264 \u22122.0\u03c3&quot;,
+     &quot;tone&quot;: &quot;bull&quot;,
+     &quot;total_events&quot;: 4,
+     &quot;mature_21d&quot;: 3,
+     &quot;pending_21d&quot;: 1,
+     &quot;avg_21d_pct&quot;: -0.4,
+     &quot;median_21d_pct&quot;: -1.27,
+     &quot;pos_rate_21d_pct&quot;: 33.33,
+     &quot;mature_63d&quot;: 2,
+     &quot;pending_63d&quot;: 2,
+     &quot;avg_63d_pct&quot;: 7.94,
+     &quot;median_63d_pct&quot;: 7.94,
+     &quot;pos_rate_63d_pct&quot;: 100.0
+    }
+   ],
+   &quot;replica&quot;: [
+    {
+     &quot;label&quot;: &quot;Stretched High&quot;,
+     &quot;events&quot;: 3,
+     &quot;mature_21d&quot;: 3,
+     &quot;pending_21d&quot;: 0,
+     &quot;avg_21d_pct&quot;: 0.85,
+     &quot;median_21d_pct&quot;: 2.45,
+     &quot;pos_rate_21d_pct&quot;: 66.7,
+     &quot;mature_63d&quot;: 3,
+     &quot;pending_63d&quot;: 0,
+     &quot;avg_63d_pct&quot;: -2.81,
+     &quot;median_63d_pct&quot;: 4.31,
+     &quot;pos_rate_63d_pct&quot;: 66.7
+    },
+    {
+     &quot;label&quot;: &quot;Stretched Low&quot;,
+     &quot;events&quot;: 4,
+     &quot;mature_21d&quot;: 3,
+     &quot;pending_21d&quot;: 1,
+     &quot;avg_21d_pct&quot;: -0.4,
+     &quot;median_21d_pct&quot;: -1.27,
+     &quot;pos_rate_21d_pct&quot;: 33.3,
+     &quot;mature_63d&quot;: 2,
+     &quot;pending_63d&quot;: 2,
+     &quot;avg_63d_pct&quot;: 7.94,
+     &quot;median_63d_pct&quot;: 7.94,
+     &quot;pos_rate_63d_pct&quot;: 100.0
+    }
+   ]
+  }
+ }
+}</pre></div>
+</body></html>
