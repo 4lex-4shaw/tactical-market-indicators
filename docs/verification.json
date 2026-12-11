@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-11 10:50 ET",
+  "checked_at": "2026-12-11 10:44 ET",
   "result": {
    "pivot_algorithm_on_page_series": "6 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -83,7 +83,7 @@
      }
     ]
    },
-   "intraday_5m_match": "91 of 94 bars (VIX and VVIX within 0.01)",
+   "intraday_5m_match": "89 of 93 bars (VIX and VVIX within 0.01)",
    "latest_close": {
     "page": {
      "date": "2026-12-10",
@@ -104,7 +104,7 @@
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-11 10:50 ET",
+  "checked_at": "2026-12-11 10:45 ET",
   "result": {
    "residual_series": "500 of 501 common days within 0.0015 (page has 511 days from 2024-11-26, replica has 501 from 2024-12-11)",
    "residual_mismatch_days": [
@@ -237,7 +237,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-11 10:50 ET",
+  "checked_at": "2026-12-11 10:45 ET",
   "result": {
    "dma20_5y": {
     "match": "5499 of 7012 days within 0.0015",
@@ -283,7 +283,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-11 10:50 ET",
+  "checked_at": "2026-12-11 10:45 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -505,222 +505,14 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-11 10:51 ET",
+  "checked_at": "2026-12-11 10:52 ET",
   "result": {
    "macro_etfs": {
-    "page_as_of": "2026-12-11",
-    "compared_with": "live endpoint",
-    "rows_fully_matching": "1 of 49",
-    "field_match_pct": 36.3,
+    "page_as_of": "2026-12-10",
+    "compared_with": "local snapshot of the live endpoint taken while it showed the 2026-12-10 close",
+    "rows_fully_matching": "48 of 49",
+    "field_match_pct": 99.85,
     "mismatched_rows": [
-     [
-      "XLK",
-      {
-       "z_score": [
-        -1.87,
-        -1.83
-       ],
-       "days_since_cross": [
-        8,
-        7
-       ]
-      }
-     ],
-     [
-      "COPX",
-      {
-       "z_score": [
-        -1.68,
-        -1.66
-       ],
-       "days_since_cross": [
-        8,
-        7
-       ]
-      }
-     ],
-     [
-      "SLV",
-      {
-       "z_score": [
-        -1.61,
-        -1.58
-       ],
-       "days_since_cross": [
-        7,
-        6
-       ]
-      }
-     ],
-     [
-      "EWZ",
-      {
-       "z_score": [
-        -1.5,
-        -1.52
-       ],
-       "days_since_cross": [
-        10,
-        9
-       ]
-      }
-     ],
-     [
-      "GLD",
-      {
-       "z_score": [
-        -1.43,
-        -1.45
-       ],
-       "days_since_cross": [
-        6,
-        5
-       ]
-      }
-     ],
-     [
-      "URA",
-      {
-       "z_score": [
-        -1.27,
-        -1.26
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "EEM",
-      {
-       "z_score": [
-        -1.26,
-        -1.18
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "SPHB",
-      {
-       "z_score": [
-        -1.09,
-        -1.03
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "UUP",
-      {
-       "z_score": [
-        1.32,
-        1.32
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "TAN",
-      {
-       "z_score": [
-        -0.95,
-        -0.94
-       ],
-       "days_since_cross": [
-        7,
-        6
-       ]
-      }
-     ],
-     [
-      "FXI",
-      {
-       "z_score": [
-        -0.87,
-        -0.93
-       ],
-       "days_since_cross": [
-        0,
-        16
-       ]
-      }
-     ],
-     [
-      "TLT",
-      {
-       "z_score": [
-        0.59,
-        0.48
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "IEF",
-      {
-       "z_score": [
-        0.59,
-        0.46
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "LQD",
-      {
-       "z_score": [
-        0.29,
-        0.22
-       ],
-       "days_since_cross": [
-        2,
-        1
-       ]
-      }
-     ],
-     [
-      "TIP",
-      {
-       "z_score": [
-        0.05,
-        -0.07
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XOP",
-      {
-       "z_score": [
-        -1.51,
-        -1.3
-       ],
-       "days_since_cross": [
-        0,
-        7
-       ]
-      }
-     ],
      [
       "SPY",
       {
@@ -733,543 +525,23 @@
         0
        ]
       }
-     ],
-     [
-      "USO",
-      {
-       "z_score": [
-        -1.3,
-        -1.1
-       ],
-       "days_since_cross": [
-        0,
-        7
-       ]
-      }
-     ],
-     [
-      "DIA",
-      {
-       "z_score": [
-        -1.11,
-        -0.95
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLE",
-      {
-       "z_score": [
-        -1.05,
-        -0.8
-       ],
-       "days_since_cross": [
-        0,
-        7
-       ]
-      }
-     ],
-     [
-      "EFA",
-      {
-       "z_score": [
-        -0.88,
-        -0.73
-       ],
-       "days_since_cross": [
-        0,
-        6
-       ]
-      }
-     ],
-     [
-      "OIH",
-      {
-       "z_score": [
-        -0.81,
-        -0.62
-       ],
-       "days_since_cross": [
-        0,
-        8
-       ]
-      }
-     ],
-     [
-      "IWM",
-      {
-       "z_score": [
-        -0.62,
-        -0.5
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "HYG",
-      {
-       "z_score": [
-        -0.49,
-        -0.47
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLI",
-      {
-       "z_score": [
-        -0.37,
-        -0.27
-       ],
-       "days_since_cross": [
-        0,
-        8
-       ]
-      }
-     ],
-     [
-      "RSP",
-      {
-       "z_score": [
-        -0.35,
-        -0.21
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLB",
-      {
-       "z_score": [
-        -0.32,
-        -0.21
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLRE",
-      {
-       "z_score": [
-        0.27,
-        0.29
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XHB",
-      {
-       "z_score": [
-        0.18,
-        0.16
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLY",
-      {
-       "z_score": [
-        -0.08,
-        -0.0
-       ],
-       "days_since_cross": [
-        4,
-        3
-       ]
-      }
-     ],
-     [
-      "XLU",
-      {
-       "z_score": [
-        0.04,
-        0.23
-       ],
-       "days_since_cross": [
-        3,
-        2
-       ]
-      }
-     ],
-     [
-      "IBIT",
-      {
-       "z_score": [
-        -3.23,
-        -3.16
-       ],
-       "days_since_cross": [
-        52,
-        51
-       ]
-      }
-     ],
-     [
-      "CIBR",
-      {
-       "z_score": [
-        1.45,
-        1.5
-       ],
-       "days_since_cross": [
-        12,
-        11
-       ]
-      }
-     ],
-     [
-      "QQQ",
-      {
-       "z_score": [
-        -1.33,
-        -1.29
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "EWJ",
-      {
-       "z_score": [
-        -1.09,
-        -0.95
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "ITA",
-      {
-       "z_score": [
-        0.66,
-        0.56
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "XLC",
-      {
-       "z_score": [
-        0.65,
-        0.63
-       ],
-       "days_since_cross": [
-        11,
-        10
-       ]
-      }
-     ],
-     [
-      "XBI",
-      {
-       "z_score": [
-        0.55,
-        0.63
-       ],
-       "days_since_cross": [
-        11,
-        10
-       ]
-      }
-     ],
-     [
-      "IGV",
-      {
-       "z_score": [
-        -0.42,
-        -0.36
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "GDX",
-      {
-       "z_score": [
-        -0.34,
-        -0.31
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "KRE",
-      {
-       "z_score": [
-        -1.37,
-        -1.23
-       ],
-       "days_since_cross": [
-        18,
-        17
-       ]
-      }
-     ],
-     [
-      "XLF",
-      {
-       "z_score": [
-        -0.68,
-        -0.52
-       ],
-       "days_since_cross": [
-        17,
-        16
-       ]
-      }
-     ],
-     [
-      "RSPS",
-      {
-       "z_score": [
-        0.49,
-        0.61
-       ],
-       "days_since_cross": [
-        16,
-        15
-       ]
-      }
-     ],
-     [
-      "XRT",
-      {
-       "z_score": [
-        -0.43,
-        -0.42
-       ],
-       "days_since_cross": [
-        18,
-        17
-       ]
-      }
-     ],
-     [
-      "XLP",
-      {
-       "z_score": [
-        0.38,
-        0.55
-       ],
-       "days_since_cross": [
-        17,
-        16
-       ]
-      }
-     ],
-     [
-      "XLV",
-      {
-       "z_score": [
-        -0.12,
-        0.04
-       ],
-       "days_since_cross": [
-        18,
-        17
-       ]
-      }
-     ],
-     [
-      "SPLV",
-      {
-       "z_score": [
-        -0.05,
-        0.2
-       ],
-       "days_since_cross": [
-        17,
-        16
-       ]
-      }
-     ],
-     [
-      "IHI",
-      {
-       "z_score": [
-        0.0,
-        0.11
-       ],
-       "days_since_cross": [
-        18,
-        17
-       ]
-      }
      ]
     ],
     "page_counts": {
      "total": 49,
      "peaked": 0,
-     "bottoming": 9,
-     "fresh_turns": 23,
+     "bottoming": 11,
+     "fresh_turns": 20,
      "stretched": 1,
-     "mid_move": 16
+     "mid_move": 17
     }
    },
    "ratios": {
-    "page_as_of": "2026-12-11",
-    "compared_with": "live endpoint",
-    "rows_fully_matching": "5 of 16",
-    "field_match_pct": 51.44,
+    "page_as_of": "2026-12-10",
+    "compared_with": "local snapshot of the live endpoint taken while it showed the 2026-12-10 close",
+    "rows_fully_matching": "15 of 16",
+    "field_match_pct": 95.19,
     "mismatched_rows": [
-     [
-      "SPLV/SPHB",
-      {
-       "z_score": [
-        1.02,
-        1.07
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "XLK/XLP",
-      {
-       "z_score": [
-        -2.0,
-        -2.04
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "HYG/TLT",
-      {
-       "z_score": [
-        -1.08,
-        -0.91
-       ],
-       "days_since_cross": [
-        1,
-        0
-       ]
-      }
-     ],
-     [
-      "XLY/XLP",
-      {
-       "z_score": [
-        -0.3,
-        -0.32
-       ],
-       "days_since_cross": [
-        3,
-        2
-       ]
-      }
-     ],
-     [
-      "IBIT/GLD",
-      {
-       "z_score": [
-        -2.5,
-        -2.41
-       ],
-       "days_since_cross": [
-        46,
-        45
-       ]
-      }
-     ],
-     [
-      "COPX/GLD",
-      {
-       "z_score": [
-        -1.21,
-        -1.16
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
-     [
-      "XBI/XLV",
-      {
-       "z_score": [
-        0.7,
-        0.71
-       ],
-       "days_since_cross": [
-        13,
-        12
-       ]
-      }
-     ],
-     [
-      "KRE/XLF",
-      {
-       "z_score": [
-        -1.48,
-        -1.4
-       ],
-       "days_since_cross": [
-        11,
-        10
-       ]
-      }
-     ],
-     [
-      "IWM/QQQ",
-      {
-       "z_score": [
-        1.06,
-        1.15
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
-     ],
      [
       "RTY/NDX",
       {
@@ -1282,37 +554,24 @@
         8
        ]
       }
-     ],
-     [
-      "RSPS/RSP",
-      {
-       "z_score": [
-        0.89,
-        0.86
-       ],
-       "days_since_cross": [
-        9,
-        8
-       ]
-      }
      ]
     ],
     "page_counts": {
      "total": 16,
      "peaked": 2,
-     "bottoming": 2,
+     "bottoming": 3,
      "fresh_turns": 3,
      "stretched": 2,
-     "mid_move": 7
+     "mid_move": 6
     }
    }
   }
  },
  "cta": {
-  "checked_at": "2026-12-11 10:51 ET",
+  "checked_at": "2026-12-11 10:45 ET",
   "result": {
-   "page_as_of": "2026-12-11",
-   "compared_with": "live endpoint",
+   "page_as_of": "2026-12-10",
+   "compared_with": "local snapshot of the live endpoint for 2026-12-10",
    "funds": {
     "DBMF": {
      "roots_matching": "10 of 10",

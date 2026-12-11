@@ -119,6 +119,8 @@ def verify():
             snap = L.snapshot("scanner_%s" % key, last_close)
             if snap and rows_asof(snap) == last_close:
                 d, source = snap, "local snapshot of the live endpoint taken while it showed the %s close" % last_close
+            else:
+                raise L.NotComparable("live scanner shows %s and the replica uses the %s close; rerun after the close" % (rows_asof(d), last_close))
         L.save_snapshot("scanner_%s_%s" % (key, rows_asof(d)), d)
         page = {r["query"]: r for r in d["rows"]}
         rows, _ = scan(key)

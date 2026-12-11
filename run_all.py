@@ -14,6 +14,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from tmi.live import NotComparable
+
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 
@@ -86,6 +88,9 @@ def main():
             try:
                 v = mod.verify()
                 ver[slug] = dict(checked_at=datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %H:%M ET"), result=v)
+            except NotComparable as e:
+                print("kept the previous verification for %s: %s" % (slug, e))
+                v = (ver.get(slug) or {}).get("result")
             except Exception as e:  # noqa: BLE001
                 ver[slug] = dict(error=str(e)[:300])
                 traceback.print_exc()

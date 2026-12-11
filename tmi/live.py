@@ -30,3 +30,7 @@ def save_snapshot(name, payload):
 def snapshot(prefix, as_of):
     f = SNAP_DIR / ("%s_%s.json" % (prefix, as_of))
     return json.loads(f.read_text()) if f.exists() else None
+
+
+class NotComparable(Exception):
+    """Raised by verify() when the live page has moved to a session the replica does not use (for example the intraday session)."""
