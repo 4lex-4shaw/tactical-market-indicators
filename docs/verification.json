@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-12 06:31 ET",
+  "checked_at": "2026-12-12 07:21 ET",
   "result": {
    "pivot_algorithm_on_page_series": "6 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -111,7 +111,7 @@
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-12 06:31 ET",
+  "checked_at": "2026-12-12 07:21 ET",
   "result": {
    "residual_series": "501 of 502 common days within 0.0015 (page has 512 days from 2024-11-26, replica has 502 from 2024-12-11)",
    "residual_mismatch_days": [
@@ -244,7 +244,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-12 06:31 ET",
+  "checked_at": "2026-12-12 07:21 ET",
   "result": {
    "dma20_5y": {
     "match": "5500 of 7013 days within 0.0015",
@@ -290,7 +290,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-12 06:31 ET",
+  "checked_at": "2026-12-12 07:21 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -512,7 +512,7 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-12 06:32 ET",
+  "checked_at": "2026-12-12 07:21 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-11",
@@ -574,7 +574,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-12 06:33 ET",
+  "checked_at": "2026-12-12 07:22 ET",
   "result": {
    "page_as_of": "2026-12-11",
    "compared_with": "live endpoint",
@@ -592,8 +592,12 @@
      "nav_replica": 23859360.0
     },
     "RSST": {
-     "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2026-12-11"
+     "roots_matching": "33 of 33",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 518509437.5,
+     "nav_replica": 518509437.5
     },
     "AHLT": {
      "roots_matching": "25 of 25",
@@ -620,8 +624,8 @@
      "reason": "replica holdings file dated 2026-12-11, page holdings dated 2026-12-10"
     }
    },
-   "history_points_matching": "393 of 419",
-   "history_match_pct": 93.79,
+   "history_points_matching": "360 of 386",
+   "history_match_pct": 93.26,
    "history_mismatch_examples": [
     [
      "2026-12-04",
@@ -708,7 +712,7 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "79 of 79",
+   "all_funds_roots_matching": "112 of 112",
    "match_pct": 100.0
   }
  }
