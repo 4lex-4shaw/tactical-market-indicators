@@ -2,12 +2,12 @@
  "as_of": "2026-12-11",
  "funds": [
   {
-   "as_of_date": "2026-12-10",
+   "as_of_date": "2026-12-11",
    "fund": "DBMF",
    "bucket": "replicator",
    "vol_scale_factor": 1.0,
-   "net_assets_usd": 5300000000.0,
-   "gross_notional_pct": 229.0,
+   "net_assets_usd": 5270000000.0,
+   "gross_notional_pct": 227.0,
    "futures_count": 10,
    "unmapped": [],
    "source": "https://stockanalysis.com/etf/dbmf/holdings/"
@@ -22,17 +22,6 @@
    "futures_count": 33,
    "unmapped": [],
    "source": "https://unlimitedetfs.com/wp-content/uploads/data/TidalFG_Holdings_HFMF.csv"
-  },
-  {
-   "as_of_date": "2026-12-11",
-   "fund": "RSST",
-   "bucket": "replicator",
-   "vol_scale_factor": 1.0,
-   "net_assets_usd": 518509437.5,
-   "gross_notional_pct": 316.4295370438653,
-   "futures_count": 34,
-   "unmapped": [],
-   "source": "https://static.returnstackedetfs.com/data/TidalFG_Holdings_RSST.csv"
   },
   {
    "as_of_date": "2026-12-10",
@@ -57,29 +46,31 @@
    "source": "https://www.virtus.com/assets/files/7zm/positions_asmf.xls"
   },
   {
-   "as_of_date": "2026-12-10",
+   "as_of_date": "2026-12-11",
    "fund": "CTA",
    "bucket": "direct_trend",
    "vol_scale_factor": 1.0,
-   "net_assets_usd": 949809707.3780584,
-   "gross_notional_pct": 182.1912116377445,
-   "futures_count": 6,
+   "net_assets_usd": 919468573.4721324,
+   "gross_notional_pct": 156.5934830091981,
+   "futures_count": 4,
    "unmapped": [],
-   "source": "https://www.simplify.us/sites/default/files/excel_holdings/2026_12_10_Simplify_Portfolio_EOD_Tracker.xlsx"
+   "source": "https://www.simplify.us/sites/default/files/excel_holdings/2026_12_11_Simplify_Portfolio_EOD_Tracker.xlsx"
   },
   {
-   "as_of_date": "2026-12-10",
+   "as_of_date": "2026-12-11",
    "fund": "KMLM",
    "bucket": "direct_trend",
    "vol_scale_factor": 1.0,
-   "net_assets_usd": 472133081.0,
-   "gross_notional_pct": 277.18902332115977,
+   "net_assets_usd": 465326675.0,
+   "gross_notional_pct": 273.5364629590599,
    "futures_count": 22,
    "unmapped": [],
-   "source": "https://kraneshares.com/csv/12_10_2026_kmlm_holdings.csv"
+   "source": "https://kraneshares.com/csv/12_11_2026_kmlm_holdings.csv"
   }
  ],
- "fetch_errors": {},
+ "fetch_errors": {
+  "RSST": "https://static.returnstackedetfs.com/data/TidalFG_Holdings_RSST.csv returned a captcha page instead of the CSV"
+ },
  "history_dates": [
   "2026-11-27",
   "2026-11-30",
@@ -98,45 +89,23 @@
    "asset_root": "6J",
    "label": "JPY/USD",
    "asset_class": "FX",
-   "replicator_avg_pct": 4.431003760252537,
-   "direct_trend_avg_pct": -21.195770592100263,
-   "spread_pct": 25.6267743523528,
+   "replicator_avg_pct": 16.43846036733592,
+   "direct_trend_avg_pct": -21.282610901401195,
+   "spread_pct": 37.72107126873712,
    "is_opposite_sign": "True",
-   "replicator_funds": "DBMF,HFMF,RSST",
+   "replicator_funds": "DBMF,HFMF",
    "direct_trend_funds": "AHLT,ASMF,KMLM"
   },
   {
-   "asset_root": "ZN",
-   "label": "US 10Y Note",
-   "asset_class": "Rates",
-   "replicator_avg_pct": -30.918579097237096,
-   "direct_trend_avg_pct": -55.16108948807756,
-   "spread_pct": 24.24251039084046,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,CTA"
-  },
-  {
-   "asset_root": "FGBL",
-   "label": "Euro-Bund",
-   "asset_class": "Rates",
-   "replicator_avg_pct": 8.748423399144777,
-   "direct_trend_avg_pct": -14.330678549430482,
-   "spread_pct": 23.079101948575257,
+   "asset_root": "6A",
+   "label": "AUD/USD",
+   "asset_class": "FX",
+   "replicator_avg_pct": 5.992993944514858,
+   "direct_trend_avg_pct": -16.49106262096796,
+   "spread_pct": 22.484056565482817,
    "is_opposite_sign": "True",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "AHLT,ASMF,KMLM"
-  },
-  {
-   "asset_root": "ZT",
-   "label": "US 2Y Note",
-   "asset_class": "Rates",
-   "replicator_avg_pct": -44.97348265036086,
-   "direct_trend_avg_pct": -23.17429590228396,
-   "spread_pct": -21.7991867480769,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "ASMF"
   },
   {
    "asset_root": "FGBM",
@@ -150,70 +119,81 @@
    "direct_trend_funds": "AHLT"
   },
   {
-   "asset_root": "6C",
-   "label": "CAD/USD",
-   "asset_class": "FX",
-   "replicator_avg_pct": -11.052176914950664,
-   "direct_trend_avg_pct": -27.852594845737304,
-   "spread_pct": 16.80041793078664,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,KMLM"
-  },
-  {
-   "asset_root": "6E",
-   "label": "EUR/USD",
-   "asset_class": "FX",
-   "replicator_avg_pct": -49.822320938616514,
-   "direct_trend_avg_pct": -34.523583739302694,
-   "spread_pct": -15.29873719931382,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,KMLM"
-  },
-  {
-   "asset_root": "RB",
-   "label": "RBOB Gasoline",
-   "asset_class": "Energy",
-   "replicator_avg_pct": 1.0841148865299102,
-   "direct_trend_avg_pct": 12.026571315638833,
-   "spread_pct": -10.942456429108923,
-   "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "CTA,KMLM"
-  },
-  {
-   "asset_root": "FLG",
-   "label": "UK Long Gilt",
+   "asset_root": "FGBL",
+   "label": "Euro-Bund",
    "asset_class": "Rates",
-   "replicator_avg_pct": -1.8133929666889128,
-   "direct_trend_avg_pct": -11.123905943970582,
-   "spread_pct": 9.31051297728167,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_avg_pct": 6.742012128573441,
+   "direct_trend_avg_pct": -13.665980258933226,
+   "spread_pct": 20.407992387506667,
+   "is_opposite_sign": "True",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "AHLT,ASMF,KMLM"
+  },
+  {
+   "asset_root": "ZN",
+   "label": "US 10Y Note",
+   "asset_class": "Rates",
+   "replicator_avg_pct": -38.56597340624393,
+   "direct_trend_avg_pct": -56.50880590294952,
+   "spread_pct": 17.94283249670559,
+   "is_opposite_sign": "False",
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "AHLT,ASMF,CTA"
   },
   {
    "asset_root": "ZF",
    "label": "US 5Y Note",
    "asset_class": "Rates",
-   "replicator_avg_pct": -24.67931025394213,
+   "replicator_avg_pct": -19.506282817309433,
    "direct_trend_avg_pct": -33.06364550338898,
-   "spread_pct": 8.384335249446853,
+   "spread_pct": 13.55736268607955,
    "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "AHLT"
   },
   {
-   "asset_root": "BZ",
-   "label": "Brent Crude",
-   "asset_class": "Energy",
-   "replicator_avg_pct": 1.7913926590776854,
-   "direct_trend_avg_pct": 10.160447647462048,
-   "spread_pct": -8.369054988384363,
+   "asset_root": "6C",
+   "label": "CAD/USD",
+   "asset_class": "FX",
+   "replicator_avg_pct": -15.34224933108013,
+   "direct_trend_avg_pct": -27.940921438520945,
+   "spread_pct": 12.598672107440816,
    "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "AHLT,ASMF,CTA"
+   "replicator_funds": "HFMF",
+   "direct_trend_funds": "AHLT,ASMF,KMLM"
+  },
+  {
+   "asset_root": "ES",
+   "label": "S&P 500",
+   "asset_class": "Equities",
+   "replicator_avg_pct": 9.281654243869072,
+   "direct_trend_avg_pct": -1.6099098241739158,
+   "spread_pct": 10.891564068042989,
+   "is_opposite_sign": "True",
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "AHLT"
+  },
+  {
+   "asset_root": "CT",
+   "label": "Cotton",
+   "asset_class": "Ag/Softs",
+   "replicator_avg_pct": 1.8174313979922345,
+   "direct_trend_avg_pct": 12.569643306411804,
+   "spread_pct": -10.75221190841957,
+   "is_opposite_sign": "False",
+   "replicator_funds": "HFMF",
+   "direct_trend_funds": "CTA"
+  },
+  {
+   "asset_root": "FLG",
+   "label": "UK Long Gilt",
+   "asset_class": "Rates",
+   "replicator_avg_pct": -1.1846493367801987,
+   "direct_trend_avg_pct": -11.322307327906872,
+   "spread_pct": 10.137657991126673,
+   "is_opposite_sign": "False",
+   "replicator_funds": "HFMF",
+   "direct_trend_funds": "AHLT,ASMF,KMLM"
   },
   {
    "asset_root": "RTY",
@@ -227,224 +207,158 @@
    "direct_trend_funds": "AHLT"
   },
   {
-   "asset_root": "ES",
-   "label": "S&P 500",
-   "asset_class": "Equities",
-   "replicator_avg_pct": 5.921980452616212,
-   "direct_trend_avg_pct": -1.6099098241739158,
-   "spread_pct": 7.5318902767901275,
-   "is_opposite_sign": "True",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT"
-  },
-  {
    "asset_root": "NG",
    "label": "Natural Gas",
    "asset_class": "Energy",
-   "replicator_avg_pct": -0.044737984512492335,
-   "direct_trend_avg_pct": -7.31864624415081,
-   "spread_pct": 7.2739082596383176,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_avg_pct": 0.6846160165234944,
+   "direct_trend_avg_pct": -7.532074106862669,
+   "spread_pct": 8.216690123386163,
+   "is_opposite_sign": "True",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "KMLM"
-  },
-  {
-   "asset_root": "6A",
-   "label": "AUD/USD",
-   "asset_class": "FX",
-   "replicator_avg_pct": -9.36925046893548,
-   "direct_trend_avg_pct": -16.398838852551652,
-   "spread_pct": 7.029588383616172,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,KMLM"
   },
   {
    "asset_root": "ZC",
    "label": "Corn",
    "asset_class": "Ag/Softs",
-   "replicator_avg_pct": -0.43390652364240356,
-   "direct_trend_avg_pct": -6.083915286568459,
-   "spread_pct": 5.650008762926055,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_avg_pct": 1.7778138223321998,
+   "direct_trend_avg_pct": -6.1137383658490965,
+   "spread_pct": 7.891552188181296,
+   "is_opposite_sign": "True",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "ASMF,KMLM"
   },
   {
-   "asset_root": "HO",
-   "label": "Heating Oil / ULSD",
-   "asset_class": "Energy",
-   "replicator_avg_pct": 0.9497699836948484,
-   "direct_trend_avg_pct": 6.440681499291087,
-   "spread_pct": -5.490911515596239,
+   "asset_root": "ZT",
+   "label": "US 2Y Note",
+   "asset_class": "Rates",
+   "replicator_avg_pct": -29.827731150374525,
+   "direct_trend_avg_pct": -23.17429590228396,
+   "spread_pct": -6.653435248090567,
    "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "KMLM"
-  },
-  {
-   "asset_root": "FTSE",
-   "label": "FTSE 100",
-   "asset_class": "Equities",
-   "replicator_avg_pct": 5.458272280723916,
-   "direct_trend_avg_pct": 10.365146316343665,
-   "spread_pct": -4.906874035619749,
-   "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "AHLT"
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "ASMF"
   },
   {
    "asset_root": "LE",
    "label": "Live Cattle",
    "asset_class": "Ag/Softs",
    "replicator_avg_pct": -1.8537798163907164,
-   "direct_trend_avg_pct": -6.651366164278584,
-   "spread_pct": 4.797586347887868,
+   "direct_trend_avg_pct": -6.694490488859252,
+   "spread_pct": 4.840710672468536,
    "is_opposite_sign": "False",
    "replicator_funds": "HFMF",
    "direct_trend_funds": "KMLM"
   },
   {
+   "asset_root": "HG",
+   "label": "CME Copper",
+   "asset_class": "Metals",
+   "replicator_avg_pct": -0.2908711717330222,
+   "direct_trend_avg_pct": -4.013311185459209,
+   "spread_pct": 3.7224400137261866,
+   "is_opposite_sign": "False",
+   "replicator_funds": "HFMF",
+   "direct_trend_funds": "AHLT,ASMF,KMLM"
+  },
+  {
    "asset_root": "SB",
    "label": "Sugar #11",
    "asset_class": "Ag/Softs",
-   "replicator_avg_pct": 1.8346234831971557,
-   "direct_trend_avg_pct": 6.37070716084815,
-   "spread_pct": -4.5360836776509945,
+   "replicator_avg_pct": 3.030793784912923,
+   "direct_trend_avg_pct": 6.508343412721826,
+   "spread_pct": -3.4775496278089024,
    "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "KMLM"
-  },
-  {
-   "asset_root": "CL",
-   "label": "WTI Crude",
-   "asset_class": "Energy",
-   "replicator_avg_pct": 3.01534443916489,
-   "direct_trend_avg_pct": 7.297436972499052,
-   "spread_pct": -4.282092533334162,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,CTA,KMLM"
   },
   {
    "asset_root": "ZS",
    "label": "Soybeans",
    "asset_class": "Ag/Softs",
-   "replicator_avg_pct": 2.7671258694395044,
-   "direct_trend_avg_pct": 6.207598276724015,
-   "spread_pct": -3.4404724072845108,
+   "replicator_avg_pct": 3.3320256704287123,
+   "direct_trend_avg_pct": 6.261165878788273,
+   "spread_pct": -2.929140208359561,
    "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "KMLM"
   },
   {
-   "asset_root": "FDAX",
-   "label": "DAX",
-   "asset_class": "Equities",
-   "replicator_avg_pct": 1.731203621534854,
-   "direct_trend_avg_pct": 4.728343090223317,
-   "spread_pct": -2.9971394686884625,
+   "asset_root": "6E",
+   "label": "EUR/USD",
+   "asset_class": "FX",
+   "replicator_avg_pct": -36.552062639148744,
+   "direct_trend_avg_pct": -34.61065496332736,
+   "spread_pct": -1.941407675821381,
    "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "AHLT"
-  },
-  {
-   "asset_root": "HG",
-   "label": "CME Copper",
-   "asset_class": "Metals",
-   "replicator_avg_pct": -1.0957365145742937,
-   "direct_trend_avg_pct": -4.0163050725955065,
-   "spread_pct": 2.9205685580212126,
-   "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "DBMF,HFMF",
    "direct_trend_funds": "AHLT,ASMF,KMLM"
-  },
-  {
-   "asset_root": "ZW",
-   "label": "CBOT Wheat",
-   "asset_class": "Ag/Softs",
-   "replicator_avg_pct": -3.798146875581218,
-   "direct_trend_avg_pct": -6.566204794279179,
-   "spread_pct": 2.768057918697961,
-   "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "KMLM"
-  },
-  {
-   "asset_root": "SI",
-   "label": "Silver",
-   "asset_class": "Metals",
-   "replicator_avg_pct": -1.1112603905112142,
-   "direct_trend_avg_pct": -3.66745526897943,
-   "spread_pct": 2.556194878468216,
-   "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "AHLT"
-  },
-  {
-   "asset_root": "ZB",
-   "label": "US 30Y Bond",
-   "asset_class": "Rates",
-   "replicator_avg_pct": -9.953187063768437,
-   "direct_trend_avg_pct": -12.43484786998432,
-   "spread_pct": 2.481660806215883,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT"
-  },
-  {
-   "asset_root": "VG",
-   "label": "Euro Stoxx 50",
-   "asset_class": "Equities",
-   "replicator_avg_pct": 0.2546822014208758,
-   "direct_trend_avg_pct": 2.6107729047503625,
-   "spread_pct": -2.3560907033294867,
-   "is_opposite_sign": "False",
-   "replicator_funds": "RSST",
-   "direct_trend_funds": "AHLT,ASMF"
   },
   {
    "asset_root": "6B",
    "label": "GBP/USD",
    "asset_class": "FX",
-   "replicator_avg_pct": -20.672992585463078,
-   "direct_trend_avg_pct": -22.63906588649939,
-   "spread_pct": 1.9660733010363138,
+   "replicator_avg_pct": -20.809325459693806,
+   "direct_trend_avg_pct": -22.71836079039903,
+   "spread_pct": 1.9090353307052226,
    "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "AHLT,ASMF,KMLM"
   },
   {
-   "asset_root": "MME",
-   "label": "MSCI EM",
-   "asset_class": "Equities",
-   "replicator_avg_pct": 1.2934917365763376,
-   "direct_trend_avg_pct": -0.2752521783111123,
-   "spread_pct": 1.56874391488745,
-   "is_opposite_sign": "True",
+   "asset_root": "ZB",
+   "label": "US 30Y Bond",
+   "asset_class": "Rates",
+   "replicator_avg_pct": -14.236251150491881,
+   "direct_trend_avg_pct": -12.43484786998432,
+   "spread_pct": -1.8014032805075608,
+   "is_opposite_sign": "False",
    "replicator_funds": "DBMF,HFMF",
-   "direct_trend_funds": "ASMF"
-  },
-  {
-   "asset_root": "GC",
-   "label": "Gold",
-   "asset_class": "Metals",
-   "replicator_avg_pct": -5.941975409877833,
-   "direct_trend_avg_pct": -6.9279422508637545,
-   "spread_pct": 0.9859668409859212,
-   "is_opposite_sign": "False",
-   "replicator_funds": "DBMF,HFMF,RSST",
-   "direct_trend_funds": "AHLT,ASMF,KMLM"
+   "direct_trend_funds": "AHLT"
   },
   {
    "asset_root": "NQ",
    "label": "Nasdaq 100",
    "asset_class": "Equities",
-   "replicator_avg_pct": -1.9397224844980905,
+   "replicator_avg_pct": -3.271043313818979,
    "direct_trend_avg_pct": -1.4845386387311932,
-   "spread_pct": -0.4551838457668973,
+   "spread_pct": -1.7865046750877858,
    "is_opposite_sign": "False",
-   "replicator_funds": "HFMF,RSST",
+   "replicator_funds": "HFMF",
    "direct_trend_funds": "AHLT"
+  },
+  {
+   "asset_root": "MME",
+   "label": "MSCI EM",
+   "asset_class": "Equities",
+   "replicator_avg_pct": 0.7934917365763372,
+   "direct_trend_avg_pct": -0.2752521783111123,
+   "spread_pct": 1.0687439148874496,
+   "is_opposite_sign": "True",
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "ASMF"
+  },
+  {
+   "asset_root": "CL",
+   "label": "WTI Crude",
+   "asset_class": "Energy",
+   "replicator_avg_pct": 3.701561986574661,
+   "direct_trend_avg_pct": 3.9852821362263824,
+   "spread_pct": -0.28372014965172143,
+   "is_opposite_sign": "False",
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "AHLT,ASMF,KMLM"
+  },
+  {
+   "asset_root": "GC",
+   "label": "Gold",
+   "asset_class": "Metals",
+   "replicator_avg_pct": -6.96243738306476,
+   "direct_trend_avg_pct": -6.960659384132175,
+   "spread_pct": -0.0017779989325852341,
+   "is_opposite_sign": "False",
+   "replicator_funds": "DBMF,HFMF",
+   "direct_trend_funds": "AHLT,ASMF,KMLM"
   }
  ],
  "consensus": [
@@ -452,29 +366,29 @@
    "asset_root": "ZL",
    "label": "Soybean Oil",
    "asset_class": "Ag/Softs",
-   "avg_pct": -11.423977998659335,
+   "avg_pct": -11.473984325707628,
    "funds": 1
   },
   {
    "asset_root": "ZW",
    "label": "CBOT Wheat",
    "asset_class": "Ag/Softs",
-   "avg_pct": -5.182175834930199,
-   "funds": 2
+   "avg_pct": -6.5858410115861075,
+   "funds": 1
   },
   {
    "asset_root": "LE",
    "label": "Live Cattle",
    "asset_class": "Ag/Softs",
-   "avg_pct": -4.2525729903346505,
+   "avg_pct": -4.274135152624984,
    "funds": 2
   },
   {
    "asset_root": "ZC",
    "label": "Corn",
    "asset_class": "Ag/Softs",
-   "avg_pct": -3.2589109051054312,
-   "funds": 4
+   "avg_pct": -3.4832209697886647,
+   "funds": 3
   },
   {
    "asset_root": "HE",
@@ -487,77 +401,70 @@
    "asset_root": "KC",
    "label": "Coffee",
    "asset_class": "Ag/Softs",
-   "avg_pct": -0.34414542015701727,
-   "funds": 2
+   "avg_pct": -0.6496271274669564,
+   "funds": 1
   },
   {
    "asset_root": "CC",
    "label": "Cocoa",
    "asset_class": "Ag/Softs",
-   "avg_pct": 0.5246575305078469,
-   "funds": 2
-  },
-  {
-   "asset_root": "CT",
-   "label": "Cotton",
-   "asset_class": "Ag/Softs",
-   "avg_pct": 1.8174313979922345,
+   "avg_pct": 0.5464312538140168,
    "funds": 1
   },
   {
    "asset_root": "SB",
    "label": "Sugar #11",
    "asset_class": "Ag/Softs",
-   "avg_pct": 3.3466513757474874,
-   "funds": 3
+   "avg_pct": 4.769568598817374,
+   "funds": 2
   },
   {
    "asset_root": "ZS",
    "label": "Soybeans",
    "asset_class": "Ag/Softs",
-   "avg_pct": 3.913950005201008,
-   "funds": 3
+   "avg_pct": 4.796595774608493,
+   "funds": 2
+  },
+  {
+   "asset_root": "CT",
+   "label": "Cotton",
+   "asset_class": "Ag/Softs",
+   "avg_pct": 7.193537352202019,
+   "funds": 2
   },
   {
    "asset_root": "NG",
    "label": "Natural Gas",
    "asset_class": "Energy",
-   "avg_pct": -2.4693740710585983,
-   "funds": 3
-  },
-  {
-   "asset_root": "LSGO",
-   "label": "ICE Gasoil",
-   "asset_class": "Energy",
-   "avg_pct": 0.7442294625543822,
-   "funds": 1
-  },
-  {
-   "asset_root": "HO",
-   "label": "Heating Oil / ULSD",
-   "asset_class": "Energy",
-   "avg_pct": 3.6952257414929677,
+   "avg_pct": -3.423729045169587,
    "funds": 2
   },
   {
    "asset_root": "CL",
    "label": "WTI Crude",
    "asset_class": "Energy",
-   "avg_pct": 5.462254458212983,
-   "funds": 7
+   "avg_pct": 3.8717940763656933,
+   "funds": 5
   },
   {
-   "asset_root": "BZ",
-   "label": "Brent Crude",
+   "asset_root": "HO",
+   "label": "Heating Oil / ULSD",
    "asset_class": "Energy",
-   "avg_pct": 8.068183900365957,
-   "funds": 4
+   "avg_pct": 6.276934155988371,
+   "funds": 1
   },
   {
    "asset_root": "RB",
    "label": "RBOB Gasoline",
    "asset_class": "Energy",
-   "avg_pct": 8.379085839269193,
+   "avg_pct": 6.745406332013956,
+   "funds": 1
+  },
+  {
+   "asset_root": "BZ",
+   "label": "Brent Crude",
+   "asset_class": "Energy",
+   "avg_pct": 7.406369188816392,
    "funds": 3
   },
   {
@@ -571,21 +478,21 @@
    "asset_root": "NQ",
    "label": "Nasdaq 100",
    "asset_class": "Equities",
-   "avg_pct": -1.7879945359091247,
-   "funds": 3
+   "avg_pct": -2.377790976275086,
+   "funds": 2
   },
   {
    "asset_root": "NK",
    "label": "Nikkei 225",
    "asset_class": "Equities",
-   "avg_pct": -0.8057308230137509,
-   "funds": 2
+   "avg_pct": -1.8368577363349226,
+   "funds": 1
   },
   {
    "asset_root": "MME",
    "label": "MSCI EM",
    "asset_class": "Equities",
-   "avg_pct": 0.770577098280521,
+   "avg_pct": 0.43724376494718736,
    "funds": 3
   },
   {
@@ -594,20 +501,6 @@
    "asset_class": "Equities",
    "avg_pct": 0.8371908257643161,
    "funds": 2
-  },
-  {
-   "asset_root": "PT",
-   "label": "S&P/TSX 60",
-   "asset_class": "Equities",
-   "avg_pct": 1.32664145577871,
-   "funds": 1
-  },
-  {
-   "asset_root": "VG",
-   "label": "Euro Stoxx 50",
-   "asset_class": "Equities",
-   "avg_pct": 1.8254093369738669,
-   "funds": 3
   },
   {
    "asset_root": "SPI",
@@ -631,122 +524,122 @@
    "funds": 1
   },
   {
+   "asset_root": "VG",
+   "label": "Euro Stoxx 50",
+   "asset_class": "Equities",
+   "avg_pct": 2.6107729047503625,
+   "funds": 2
+  },
+  {
    "asset_root": "FDAX",
    "label": "DAX",
    "asset_class": "Equities",
-   "avg_pct": 3.229773355879085,
-   "funds": 2
+   "avg_pct": 4.728343090223317,
+   "funds": 1
   },
   {
    "asset_root": "ES",
    "label": "S&P 500",
    "asset_class": "Equities",
-   "avg_pct": 4.039007883418679,
-   "funds": 4
+   "avg_pct": 5.651132887854743,
+   "funds": 3
   },
   {
    "asset_root": "FTSE",
    "label": "FTSE 100",
    "asset_class": "Equities",
-   "avg_pct": 7.911709298533791,
-   "funds": 2
+   "avg_pct": 10.365146316343665,
+   "funds": 1
   },
   {
    "asset_root": "6E",
    "label": "EUR/USD",
    "asset_class": "FX",
-   "avg_pct": -42.172952338959604,
-   "funds": 6
-  },
-  {
-   "asset_root": "6B",
-   "label": "GBP/USD",
-   "asset_class": "FX",
-   "avg_pct": -21.85263656608487,
+   "avg_pct": -35.38721803365591,
    "funds": 5
   },
   {
    "asset_root": "6C",
    "label": "CAD/USD",
    "asset_class": "FX",
-   "avg_pct": -21.132427673422647,
-   "funds": 5
+   "avg_pct": -24.79125341166074,
+   "funds": 4
   },
   {
-   "asset_root": "6A",
-   "label": "AUD/USD",
+   "asset_root": "6B",
+   "label": "GBP/USD",
    "asset_class": "FX",
-   "avg_pct": -13.587003499105185,
-   "funds": 5
+   "avg_pct": -22.241101957722723,
+   "funds": 4
   },
   {
    "asset_root": "6S",
    "label": "CHF/USD",
    "asset_class": "FX",
-   "avg_pct": -10.980801858937557,
+   "avg_pct": -11.119224982785033,
    "funds": 2
+  },
+  {
+   "asset_root": "6A",
+   "label": "AUD/USD",
+   "asset_class": "FX",
+   "avg_pct": -10.870048479597255,
+   "funds": 4
   },
   {
    "asset_root": "6J",
    "label": "JPY/USD",
    "asset_class": "FX",
-   "avg_pct": -8.382383415923863,
-   "funds": 6
+   "avg_pct": -6.194182393906347,
+   "funds": 5
   },
   {
    "asset_root": "GC",
    "label": "Gold",
    "asset_class": "Metals",
-   "avg_pct": -6.434958830370793,
-   "funds": 6
-  },
-  {
-   "asset_root": "HG",
-   "label": "CME Copper",
-   "asset_class": "Metals",
-   "avg_pct": -2.848077649387021,
+   "avg_pct": -6.961370583705209,
    "funds": 5
   },
   {
    "asset_root": "SI",
    "label": "Silver",
    "asset_class": "Metals",
-   "avg_pct": -2.389357829745322,
-   "funds": 2
+   "avg_pct": -3.66745526897943,
+   "funds": 1
+  },
+  {
+   "asset_root": "HG",
+   "label": "CME Copper",
+   "asset_class": "Metals",
+   "avg_pct": -3.0827011820276624,
+   "funds": 4
   },
   {
    "asset_root": "ZN",
    "label": "US 10Y Note",
    "asset_class": "Rates",
-   "avg_pct": -43.039834292657325,
-   "funds": 6
+   "avg_pct": -49.33167290426728,
+   "funds": 5
   },
   {
    "asset_root": "ZT",
    "label": "US 2Y Note",
    "asset_class": "Rates",
-   "avg_pct": -39.523685963341634,
-   "funds": 4
+   "avg_pct": -27.609919401011002,
+   "funds": 3
   },
   {
    "asset_root": "ZF",
    "label": "US 5Y Note",
    "asset_class": "Rates",
-   "avg_pct": -27.47408867042442,
-   "funds": 3
+   "avg_pct": -26.284964160349208,
+   "funds": 2
   },
   {
    "asset_root": "TN",
    "label": "US 10Y Ultra",
    "asset_class": "Rates",
-   "avg_pct": -25.52397064504785,
-   "funds": 1
-  },
-  {
-   "asset_root": "CGB",
-   "label": "Canada 10Y Bond",
-   "asset_class": "Rates",
-   "avg_pct": -23.058357141468765,
+   "avg_pct": -25.98716998117505,
    "funds": 1
   },
   {
@@ -754,6 +647,13 @@
    "label": "Euro-Schatz",
    "asset_class": "Rates",
    "avg_pct": -22.56952873002461,
+   "funds": 1
+  },
+  {
+   "asset_root": "CGB",
+   "label": "Canada 10Y Bond",
+   "asset_class": "Rates",
+   "avg_pct": -21.05612385105582,
    "funds": 1
   },
   {
@@ -767,8 +667,8 @@
    "asset_root": "ZB",
    "label": "US 30Y Bond",
    "asset_class": "Rates",
-   "avg_pct": -10.573602265322409,
-   "funds": 4
+   "avg_pct": -13.635783390322695,
+   "funds": 3
   },
   {
    "asset_root": "FGBX",
@@ -778,6 +678,13 @@
    "funds": 1
   },
   {
+   "asset_root": "FLG",
+   "label": "UK Long Gilt",
+   "asset_class": "Rates",
+   "avg_pct": -8.787892830125204,
+   "funds": 4
+  },
+  {
    "asset_root": "UB",
    "label": "US Ultra Bond",
    "asset_class": "Rates",
@@ -785,25 +692,18 @@
    "funds": 2
   },
   {
-   "asset_root": "JGB",
-   "label": "Japan 10Y Bond",
-   "asset_class": "Rates",
-   "avg_pct": -8.35914291716407,
-   "funds": 1
-  },
-  {
-   "asset_root": "FLG",
-   "label": "UK Long Gilt",
-   "asset_class": "Rates",
-   "avg_pct": -7.399700753057914,
-   "funds": 5
-  },
-  {
    "asset_root": "FGBL",
    "label": "Euro-Bund",
    "asset_class": "Rates",
-   "avg_pct": -5.099037770000378,
-   "funds": 5
+   "avg_pct": -8.56398216205656,
+   "funds": 4
+  },
+  {
+   "asset_root": "JGB",
+   "label": "Japan 10Y Bond",
+   "asset_class": "Rates",
+   "avg_pct": -6.157275423765466,
+   "funds": 1
   }
  ]
 }

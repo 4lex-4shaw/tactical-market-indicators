@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-11",
- "latest_is_live": true,
- "ratio": 4.5654,
- "vix": 24.39,
- "vvix": 111.35,
+ "latest_is_live": false,
+ "ratio": 4.5699,
+ "vix": 23.25,
+ "vvix": 106.25,
  "regime": "Elevated Risk (<= 5.2)",
  "regime_tone": "bear",
  "position": "Short Stocks / Long VIX",
@@ -20,7 +20,7 @@
  },
  "intraday": {
   "session": "2026-12-10 to 2026-12-11",
-  "bars": 92,
+  "bars": 156,
   "high": 4.93,
   "high_t": "12-10 09:35",
   "low": 4.39,
@@ -40,15 +40,15 @@
     "time": "12-11 09:55",
     "kind": "trough",
     "ratio": 4.4522
+   },
+   {
+    "time": "12-11 13:10",
+    "kind": "peak",
+    "ratio": 4.6387
    }
   ]
  },
- "live_point": {
-  "date": "2026-12-11",
-  "vix": 24.389999389648438,
-  "vvix": 111.3499984741211,
-  "time": "2026-12-11 10:35 ET"
- },
+ "live_point": null,
  "params": {
   "range": "1Y",
   "pivot_order": 2,
