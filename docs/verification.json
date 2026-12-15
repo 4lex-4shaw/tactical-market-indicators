@@ -1,22 +1,22 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-12 07:21 ET",
+  "checked_at": "2026-12-15 10:45 ET",
   "result": {
    "pivot_algorithm_on_page_series": "6 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
     {
      "case": "1Y/2D/0.15",
-     "page": 73,
-     "replica": 71,
-     "common": 68,
-     "match_pct": 89.47
+     "page": 72,
+     "replica": 70,
+     "common": 67,
+     "match_pct": 89.33
     },
     {
      "case": "3M/2D/0.15",
-     "page": 17,
+     "page": 16,
      "replica": 16,
      "common": 16,
-     "match_pct": 94.12
+     "match_pct": 100.0
     },
     {
      "case": "6M/2D/0.15",
@@ -41,90 +41,81 @@
     },
     {
      "case": "1Y/5D/0.25",
-     "page": 30,
-     "replica": 30,
-     "common": 29,
-     "match_pct": 93.55
+     "page": 29,
+     "replica": 29,
+     "common": 28,
+     "match_pct": 93.33
     }
    ],
-   "daily_vvix_match": "501 of 501 days",
-   "daily_vix_match": "483 of 501 days",
+   "daily_vvix_match": "500 of 500 days",
+   "daily_vix_match": "482 of 500 days",
    "intraday_markers": {
     "page": [
      [
       "Intraday Peak",
       [
-       "2026-12-11 09:30",
-       "2026-12-11 13:10"
+       "2026-12-14 10:30",
+       "2026-12-14 13:40",
+       "2026-12-15 09:30"
       ]
      ],
      [
       "Intraday Trough",
       [
-       "2026-12-10 15:55",
-       "2026-12-11 09:55",
-       "2026-12-11 15:25"
+       "2026-12-14 12:25",
+       "2026-12-14 15:55",
+       "2026-12-15 10:10"
       ]
      ]
     ],
     "replica": [
      {
-      "time": "12-10 15:55",
-      "kind": "trough",
-      "ratio": 4.3908
-     },
-     {
-      "time": "12-11 09:30",
+      "time": "12-14 09:35",
       "kind": "peak",
-      "ratio": 4.6116
+      "ratio": 4.6776
      },
      {
-      "time": "12-11 09:55",
+      "time": "12-15 10:10",
       "kind": "trough",
-      "ratio": 4.4522
-     },
-     {
-      "time": "12-11 13:10",
-      "kind": "peak",
-      "ratio": 4.6387
+      "ratio": 4.1595
      }
     ]
    },
-   "intraday_5m_match": "156 of 156 bars (VIX and VVIX within 0.01)",
+   "intraday_5m_match": "90 of 94 bars (VIX and VVIX within 0.01)",
    "latest_close": {
     "page": {
-     "date": "2026-12-11",
-     "vix": 23.25,
-     "vvix": 106.25
+     "date": "2026-12-14",
+     "vix": 24.61,
+     "vvix": 105.09
     },
     "replica": {
-     "date": "2026-12-11",
-     "vix": 23.25,
-     "vvix": 106.25
+     "date": "2026-12-14",
+     "vix": 24.61,
+     "vvix": 105.09
     }
    },
    "page_live_headline": {
-    "ratio": 4.59,
-    "source": "IBKR Close (Frozen)",
-    "at": "2026-12-11 15:59 ET"
+    "ratio": 4.13,
+    "source": "Cached Daily Close",
+    "at": "2026-12-15 EOD"
    }
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-12 07:21 ET",
+  "checked_at": "2026-12-15 10:46 ET",
   "result": {
-   "residual_series": "501 of 502 common days within 0.0015 (page has 512 days from 2024-11-26, replica has 502 from 2024-12-11)",
+   "residual_series": "499 of 500 common days within 0.0015 (page has 513 days from 2024-11-26, replica has 500 from 2024-12-16)",
    "residual_mismatch_days": [
-    "2026-12-11"
+    "2026-12-14"
    ],
    "bands_on_page_series": {
     "page": [
-     8.651,
-     -4.236
+     8.65,
+     -4.233
     ],
     "replica_formula": [
-     8.651,
-     -4.236
+     8.649,
+     -4.232
     ]
    },
    "signal_logic_on_page_series": "8 of 8 signals identical",
@@ -169,11 +160,11 @@
       "bull"
      ],
      [
-      "2025-03-06",
+      "2025-03-10",
       "bull"
      ],
      [
-      "2025-04-04",
+      "2025-04-08",
       "bull"
      ],
      [
@@ -197,14 +188,14 @@
       "bear"
      ]
     ],
-    "common": 8,
-    "match_pct": 100.0
+    "common": 6,
+    "match_pct": 60.0
    },
    "kpis": {
     "page": {
      "Current Residual": [
-      "-2.78",
-      "8th pct \u00b7 \u03b2=9.24"
+      "-1.67",
+      "17th pct \u00b7 \u03b2=9.10"
      ],
      "Bull (\u226598th) 63d Fwd": [
       "+8.5%",
@@ -215,124 +206,124 @@
       "No mature signals"
      ],
      "Full-History HAC T-Stat": [
-      "3.55",
-      "Corr: 39.2% (n=449)"
+      "3.54",
+      "Corr: 39.1% (n=450)"
      ]
     },
     "replica": {
-     "residual": -2.683,
-     "percentile": 8.0,
-     "beta": 9.12,
-     "hac_t": 3.19,
-     "corr": 37.1,
-     "n": 439,
+     "residual": -1.607,
+     "percentile": 16.6,
+     "beta": 9.02,
+     "hac_t": 3.06,
+     "corr": 36.4,
+     "n": 437,
      "bull": {
       "n": 4,
-      "avg": 8.49,
+      "avg": 10.2,
       "wins": 3,
       "losses": 1,
-      "avg_win": 11.91,
+      "avg_win": 14.19,
       "avg_loss": -1.78
      },
      "bear": null,
      "bands": [
-      8.666,
-      -4.272
+      8.668,
+      -4.279
      ]
     }
    }
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-12 07:21 ET",
+  "checked_at": "2026-12-15 10:46 ET",
   "result": {
    "dma20_5y": {
-    "match": "5500 of 7013 days within 0.0015",
+    "match": "5501 of 7014 days within 0.0015",
     "match_pct": 78.43,
     "last_mismatch": "2006-11-22",
     "page_first": "1999-01-27"
    },
-   "50-DMA": "7013 of 7013 days within 0.01",
-   "200-DMA": "7013 of 7013 days within 0.01",
-   "S&P 500": "7013 of 7013 days within 0.01",
+   "50-DMA": "7014 of 7014 days within 0.01",
+   "200-DMA": "7014 of 7014 days within 0.01",
+   "S&P 500": "7014 of 7014 days within 0.01",
    "page_kpis": {
     "Trend Regime": [
      "Bearish",
-     "200-DMA 20d slope: +36.7 pts"
+     "200-DMA 20d slope: +34.3 pts"
     ],
     "Tactical Oscillator": [
-     "-1.38\u03c3",
+     "-1.75\u03c3",
      "NEUTRAL \u00b7 SPX 20-DMA (5Y MAD)"
     ],
     "vs. 50-DMA": [
-     "-5.91%",
-     "50-DMA: 7,509.68"
+     "-6.81%",
+     "50-DMA: 7,494.91"
     ],
     "vs. 200-DMA": [
-     "-4.18%",
-     "200-DMA: 7,374.05"
+     "-5.29%",
+     "200-DMA: 7,374.58"
     ]
    },
    "roc5_z": {
-    "match": "7315 of 7315 days within 0.0015",
+    "match": "7316 of 7316 days within 0.0015",
     "match_pct": 100.0,
     "last_mismatch": null,
     "page_first": "1997-11-12"
    },
    "replica_latest": {
     "trend": "Bearish",
-    "osc": -1.38,
-    "slope": 36.7,
-    "vs50": -5.91,
-    "vs200": -4.18,
-    "as_of": "2026-12-11"
+    "osc": -1.749,
+    "slope": 34.3,
+    "vs50": -6.81,
+    "vs200": -5.29,
+    "as_of": "2026-12-14"
    }
   }
  },
  "momentum": {
-  "checked_at": "2026-12-12 07:21 ET",
+  "checked_at": "2026-12-15 10:46 ET",
   "result": {
    "SMH": {
-    "SMH": "252 of 252",
-    "PPO (12,26)": "252 of 252",
-    "Signal (9)": "252 of 252",
-    "20-DMA": "252 of 252",
-    "65-DMA": "252 of 252",
-    "200-DMA": "252 of 252",
-    "Rel PPO vs SPX": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "SMH": "251 of 252",
+    "PPO (12,26)": "251 of 252",
+    "Signal (9)": "251 of 252",
+    "20-DMA": "251 of 252",
+    "65-DMA": "251 of 252",
+    "200-DMA": "251 of 252",
+    "Rel PPO vs SPX": "251 of 252",
+    "z-score": "521 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
       "Bearish",
-      "20D: -3.7% \u00b7 65D: -18.6% \u00b7 200D: -19.0%"
+      "20D: -5.3% \u00b7 65D: -20.3% \u00b7 200D: -21.4%"
      ],
      [
       "Momentum Z (SMH)",
-      "-2.10\u03c3",
-      "Improving (\u25b2 8d) \u00b7 1th pct \u00b7 PPO -4.56%"
+      "-2.14\u03c3",
+      "Improving (\u25b2 10d) \u00b7 1th pct \u00b7 PPO -4.67%"
      ],
      [
       "Rel. PPO vs SPX",
-      "-3.20%",
-      "65D Range Pos: 12%"
+      "-2.98%",
+      "65D Range Pos: 6%"
      ],
      [
       "1M / 3M Return",
-      "-15.8% / -21.1%",
-      "Latest: 427.03"
+      "-14.9% / -24.0%",
+      "Latest: 414.39"
      ]
     ],
     "replica_latest": {
-     "z": -2.1,
-     "ppo": -4.56,
+     "z": -2.13,
+     "ppo": -4.65,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 8,
-     "rel": -3.2,
-     "range65": 12,
-     "ret21": -15.8,
-     "ret63": -21.1
+     "days": 9,
+     "rel": -3.11,
+     "range65": 6,
+     "ret21": -17.3,
+     "ret63": -23.5
     },
     "extreme_stats": {
      "page": [
@@ -359,12 +350,12 @@
        "total_events": 6,
        "mature_21d": 5,
        "pending_21d": 1,
-       "avg_21d_pct": 6.26,
+       "avg_21d_pct": 6.21,
        "median_21d_pct": 3.13,
        "pos_rate_21d_pct": 80.0,
        "mature_63d": 4,
        "pending_63d": 2,
-       "avg_63d_pct": 28.12,
+       "avg_63d_pct": 27.51,
        "median_63d_pct": 22.41,
        "pos_rate_63d_pct": 100.0
       }
@@ -389,12 +380,12 @@
        "events": 5,
        "mature_21d": 4,
        "pending_21d": 1,
-       "avg_21d_pct": 3.93,
+       "avg_21d_pct": 3.87,
        "median_21d_pct": 2.67,
        "pos_rate_21d_pct": 75.0,
        "mature_63d": 3,
        "pending_63d": 2,
-       "avg_63d_pct": 26.66,
+       "avg_63d_pct": 25.86,
        "median_63d_pct": 12.33,
        "pos_rate_63d_pct": 100.0
       }
@@ -402,45 +393,45 @@
     }
    },
    "SMH/XLV": {
-    "SMH/XLV": "252 of 252",
-    "PPO (12,26)": "252 of 252",
-    "Signal (9)": "252 of 252",
-    "20-DMA": "252 of 252",
-    "65-DMA": "252 of 252",
-    "200-DMA": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "SMH/XLV": "251 of 252",
+    "PPO (12,26)": "251 of 252",
+    "Signal (9)": "251 of 252",
+    "20-DMA": "251 of 252",
+    "65-DMA": "251 of 252",
+    "200-DMA": "251 of 252",
+    "z-score": "588 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
       "Bearish",
-      "20D: -1.8% \u00b7 65D: -19.9% \u00b7 200D: -27.3%"
+      "20D: -2.5% \u00b7 65D: -20.2% \u00b7 200D: -28.4%"
      ],
      [
       "Momentum Z (SMH/XLV)",
-      "-2.06\u03c3",
-      "Improving (\u25b2 9d) \u00b7 1th pct \u00b7 PPO -4.76%"
+      "-1.93\u03c3",
+      "Improving (\u25b2 11d) \u00b7 1th pct \u00b7 PPO -4.46%"
      ],
      [
       "65D Range Position",
-      "8%",
+      "6%",
       "Within trailing quarterly H/L"
      ],
      [
       "1M / 3M Return",
-      "-11.3% / -26.6%",
-      "Latest: 2.38"
+      "-9.0% / -28.2%",
+      "Latest: 2.34"
      ]
     ],
     "replica_latest": {
-     "z": -2.06,
-     "ppo": -4.76,
+     "z": -2.01,
+     "ppo": -4.66,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 9,
+     "days": 10,
      "rel": null,
-     "range65": 8,
-     "ret21": -11.3,
-     "ret63": -26.6
+     "range65": 4,
+     "ret21": -12.9,
+     "ret63": -28.4
     },
     "extreme_stats": {
      "page": [
@@ -574,58 +565,81 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-12 07:22 ET",
+  "checked_at": "2026-12-15 10:46 ET",
   "result": {
-   "page_as_of": "2026-12-11",
+   "page_as_of": "2026-12-15",
    "compared_with": "live endpoint",
    "funds": {
     "DBMF": {
-     "status": "not compared",
-     "reason": "replica holdings file dated 2026-12-11, page holdings dated 2026-12-10"
+     "roots_matching": "10 of 10",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 5270000000.0,
+     "nav_replica": 5270000000.0
     },
     "HFMF": {
      "roots_matching": "34 of 34",
      "match_pct": 100.0,
      "mismatches": [],
      "roots_only_in_replica": [],
-     "nav_page": 23859360.0,
-     "nav_replica": 23859360.0
+     "nav_page": 23628976.0,
+     "nav_replica": 23628976.0
     },
     "RSST": {
      "roots_matching": "33 of 33",
      "match_pct": 100.0,
      "mismatches": [],
      "roots_only_in_replica": [],
-     "nav_page": 518509437.5,
-     "nav_replica": 518509437.5
+     "nav_page": 514588387.5,
+     "nav_replica": 514588387.5
     },
     "AHLT": {
      "roots_matching": "25 of 25",
      "match_pct": 100.0,
      "mismatches": [],
      "roots_only_in_replica": [],
-     "nav_page": 175239622.63,
-     "nav_replica": 175239628.81
+     "nav_page": 176660935.67,
+     "nav_replica": 176660943.48
     },
     "ASMF": {
-     "roots_matching": "20 of 20",
+     "roots_matching": "20 of 22",
+     "match_pct": 90.91,
+     "mismatches": [
+      [
+       "MESH7 NYF",
+       -0.27,
+       0.0
+      ],
+      [
+       "MME",
+       0.0,
+       -0.27
+      ]
+     ],
+     "roots_only_in_replica": [],
+     "nav_page": 54084461.3,
+     "nav_replica": 54084461.3
+    },
+    "CTA": {
+     "roots_matching": "9 of 9",
      "match_pct": 100.0,
      "mismatches": [],
      "roots_only_in_replica": [],
-     "nav_page": 52762525.22,
-     "nav_replica": 52762525.22
-    },
-    "CTA": {
-     "status": "not compared",
-     "reason": "replica holdings file dated 2026-12-11, page holdings dated 2026-12-10"
+     "nav_page": 918268117.74,
+     "nav_replica": 918268117.74
     },
     "KMLM": {
-     "status": "not compared",
-     "reason": "replica holdings file dated 2026-12-11, page holdings dated 2026-12-10"
+     "roots_matching": "22 of 22",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 468719996.0,
+     "nav_replica": 468719996.0
     }
    },
-   "history_points_matching": "360 of 386",
-   "history_match_pct": 93.26,
+   "history_points_matching": "496 of 557",
+   "history_match_pct": 89.05,
    "history_mismatch_examples": [
     [
      "2026-12-04",
@@ -712,8 +726,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "112 of 112",
-   "match_pct": 100.0
+   "all_funds_roots_matching": "153 of 155",
+   "match_pct": 98.71
   }
  }
 }
