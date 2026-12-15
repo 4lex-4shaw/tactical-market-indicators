@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-15 10:45 ET",
+  "checked_at": "2026-12-15 11:51 ET",
   "result": {
    "pivot_algorithm_on_page_series": "6 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -64,7 +64,7 @@
       [
        "2026-12-14 12:25",
        "2026-12-14 15:55",
-       "2026-12-15 10:10"
+       "2026-12-15 10:55"
       ]
      ]
     ],
@@ -75,13 +75,13 @@
       "ratio": 4.6776
      },
      {
-      "time": "12-15 10:10",
+      "time": "12-15 10:55",
       "kind": "trough",
-      "ratio": 4.1595
+      "ratio": 4.1156
      }
     ]
    },
-   "intraday_5m_match": "90 of 94 bars (VIX and VVIX within 0.01)",
+   "intraday_5m_match": "103 of 107 bars (VIX and VVIX within 0.01)",
    "latest_close": {
     "page": {
      "date": "2026-12-14",
@@ -95,16 +95,16 @@
     }
    },
    "page_live_headline": {
-    "ratio": 4.13,
+    "ratio": 4.16,
     "source": "Cached Daily Close",
     "at": "2026-12-15 EOD"
    }
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-15 10:46 ET",
+  "checked_at": "2026-12-15 11:51 ET",
   "result": {
-   "residual_series": "499 of 500 common days within 0.0015 (page has 513 days from 2024-11-26, replica has 500 from 2024-12-16)",
+   "residual_series": "498 of 499 common days within 0.0015 (page has 513 days from 2024-11-26, replica has 499 from 2024-12-17)",
    "residual_mismatch_days": [
     "2026-12-14"
    ],
@@ -211,12 +211,12 @@
      ]
     },
     "replica": {
-     "residual": -1.607,
-     "percentile": 16.6,
-     "beta": 9.02,
-     "hac_t": 3.06,
-     "corr": 36.4,
-     "n": 437,
+     "residual": -2.036,
+     "percentile": 11.6,
+     "beta": 9.0,
+     "hac_t": 3.04,
+     "corr": 36.3,
+     "n": 436,
      "bull": {
       "n": 4,
       "avg": 10.2,
@@ -228,14 +228,14 @@
      "bear": null,
      "bands": [
       8.668,
-      -4.279
+      -4.282
      ]
     }
    }
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-15 10:46 ET",
+  "checked_at": "2026-12-15 11:51 ET",
   "result": {
    "dma20_5y": {
     "match": "5501 of 7014 days within 0.0015",
@@ -281,7 +281,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-15 10:46 ET",
+  "checked_at": "2026-12-15 11:51 ET",
   "result": {
    "SMH": {
     "SMH": "251 of 252",
@@ -565,7 +565,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-15 10:46 ET",
+  "checked_at": "2026-12-15 11:52 ET",
   "result": {
    "page_as_of": "2026-12-15",
    "compared_with": "live endpoint",

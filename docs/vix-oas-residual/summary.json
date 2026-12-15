@@ -1,17 +1,17 @@
 {
  "as_of": "2026-12-14",
- "oas_as_of": "2026-12-11",
- "residual": -1.607,
- "beta": 9.02,
- "percentile": 16.6,
+ "oas_as_of": "2026-12-14",
+ "residual": -2.036,
+ "beta": 9.0,
+ "percentile": 11.6,
  "bull_band": 8.668,
- "bear_band": -4.279,
- "mean": 0.729,
+ "bear_band": -4.282,
+ "mean": 0.731,
  "state": "NEUTRAL",
  "status_label": "NEUTRAL / LAST BEAR 9D",
- "hac_t_full": 3.06,
- "corr_full_pct": 36.4,
- "n_full": 437,
+ "hac_t_full": 3.04,
+ "corr_full_pct": 36.3,
+ "n_full": 436,
  "bull_stats": {
   "n": 4,
   "avg": 10.2,
@@ -87,7 +87,7 @@
    "status": "loss"
   }
  ],
- "history_start": "2024-12-16",
+ "history_start": "2024-12-17",
  "params": {
   "window": 252,
   "bull_pct": 98,
