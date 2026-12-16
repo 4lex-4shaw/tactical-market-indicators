@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-16 04:39 ET",
+  "checked_at": "2026-12-16 05:13 ET",
   "result": {
    "pivot_algorithm_on_page_series": "5 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -91,25 +91,25 @@
     }
    },
    "page_live_headline": {
-    "ratio": 4.24,
+    "ratio": 4.22,
     "source": "IBKR Synthetic (Estimated \u00b7 VIX Options)",
-    "at": "2026-12-16 04:37 ET"
+    "at": "2026-12-16 05:13 ET"
    }
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-16 04:39 ET",
+  "checked_at": "2026-12-16 05:14 ET",
   "result": {
-   "residual_series": "499 of 499 common days within 0.0015 (page has 513 days from 2024-11-26, replica has 499 from 2024-12-17)",
+   "residual_series": "499 of 499 common days within 0.0015 (page has 514 days from 2024-11-26, replica has 499 from 2024-12-17)",
    "residual_mismatch_days": [],
    "bands_on_page_series": {
     "page": [
-     8.65,
-     -4.233
+     8.648,
+     -4.229
     ],
     "replica_formula": [
-     8.649,
-     -4.232
+     8.648,
+     -4.229
     ]
    },
    "signal_logic_on_page_series": "8 of 8 signals identical",
@@ -188,8 +188,8 @@
    "kpis": {
     "page": {
      "Current Residual": [
-      "-2.04",
-      "13th pct \u00b7 \u03b2=9.00"
+      "-1.27",
+      "24th pct \u00b7 \u03b2=9.00"
      ],
      "Bull (\u226598th) 63d Fwd": [
       "+8.5%",
@@ -200,8 +200,8 @@
       "No mature signals"
      ],
      "Full-History HAC T-Stat": [
-      "3.54",
-      "Corr: 39.1% (n=450)"
+      "3.52",
+      "Corr: 38.9% (n=451)"
      ]
     },
     "replica": {
@@ -229,7 +229,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-16 04:39 ET",
+  "checked_at": "2026-12-16 05:14 ET",
   "result": {
    "dma20_5y": {
     "match": "5501 of 7014 days within 0.0015",
@@ -243,19 +243,19 @@
    "page_kpis": {
     "Trend Regime": [
      "Bearish",
-     "200-DMA 20d slope: +34.3 pts"
+     "200-DMA 20d slope: +31.9 pts"
     ],
     "Tactical Oscillator": [
-     "-1.75\u03c3",
+     "-2.20\u03c3",
      "NEUTRAL \u00b7 SPX 20-DMA (5Y MAD)"
     ],
     "vs. 50-DMA": [
-     "-6.81%",
-     "50-DMA: 7,494.91"
+     "-7.81%",
+     "50-DMA: 7,477.30"
     ],
     "vs. 200-DMA": [
-     "-5.29%",
-     "200-DMA: 7,374.58"
+     "-6.52%",
+     "200-DMA: 7,374.64"
     ]
    },
    "roc5_z": {
@@ -275,7 +275,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-16 04:39 ET",
+  "checked_at": "2026-12-16 05:14 ET",
   "result": {
    "SMH": {
     "SMH": "251 of 252",
@@ -387,33 +387,33 @@
     }
    },
    "SMH/XLV": {
-    "SMH/XLV": "251 of 251",
-    "PPO (12,26)": "251 of 251",
-    "Signal (9)": "251 of 251",
-    "20-DMA": "251 of 251",
-    "65-DMA": "251 of 251",
-    "200-DMA": "251 of 251",
-    "z-score": "1255 of 1255 within 0.0015",
+    "SMH/XLV": "251 of 252",
+    "PPO (12,26)": "251 of 252",
+    "Signal (9)": "251 of 252",
+    "20-DMA": "251 of 252",
+    "65-DMA": "251 of 252",
+    "200-DMA": "251 of 252",
+    "z-score": "587 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
       "Bearish",
-      "20D: -3.6% \u00b7 65D: -21.3% \u00b7 200D: -29.0%"
+      "20D: -2.5% \u00b7 65D: -20.2% \u00b7 200D: -28.4%"
      ],
      [
       "Momentum Z (SMH/XLV)",
-      "-2.01\u03c3",
-      "Improving (\u25b2 10d) \u00b7 1th pct \u00b7 PPO -4.66%"
+      "-1.93\u03c3",
+      "Improving (\u25b2 11d) \u00b7 1th pct \u00b7 PPO -4.46%"
      ],
      [
       "65D Range Position",
-      "4%",
+      "6%",
       "Within trailing quarterly H/L"
      ],
      [
       "1M / 3M Return",
-      "-12.9% / -28.4%",
-      "Latest: 2.33"
+      "-9.0% / -28.2%",
+      "Latest: 2.34"
      ]
     ],
     "replica_latest": {
@@ -559,7 +559,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-16 04:41 ET",
+  "checked_at": "2026-12-16 05:14 ET",
   "result": {
    "page_as_of": "2026-12-15",
    "compared_with": "live endpoint",
@@ -574,7 +574,7 @@
     },
     "RSST": {
      "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2026-12-15"
+     "reason": "replica holdings file dated 2026-12-16, page holdings dated 2026-12-15"
     },
     "AHLT": {
      "roots_matching": "25 of 25",
