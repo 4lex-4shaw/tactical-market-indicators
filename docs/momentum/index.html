@@ -14,7 +14,7 @@ th{color:#646F6C}td.n,th.n{text-align:right}.meth{font-size:12.5px;line-height:1
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head><body>
 <div class="nav"><a href="../index.html">All indicators</a></div>
 <h1>Momentum Study</h1><div class="sub">Studies built by this replica. Edit QUERIES in indicators/momentum_study.py to add tickers or ratios.</div>
-<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -2.13, Bottoming / Turning, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -2.01, Bottoming / Turning, Bearish trend</li></ul></div>
+<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -2.17, Stretched Low, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -1.95, Bottoming / Turning, Bearish trend</li></ul></div>
 <div class="panel"><h3>METHODOLOGY</h3><div class="meth">Prices are Yahoo adjusted closes over the last 12 years. PPO(12,26) = (EMA12 - EMA26) / EMA26 x 100 with EMAs seeded on the first close
 (no bias adjustment). Signal is the 9-day EMA of PPO and the histogram is PPO minus Signal. A cross is a sign change of the histogram. Relative momentum is the
 PPO of the ticker's adjusted close divided by the S&amp;P 500 close. The z-score standardizes PPO over the last 5 calendar years with the sample mean and
@@ -24,46 +24,46 @@ Leading (+,+), Weakening (+,-), Improving (-,+), Lagging (-,-). +/-2 sigma event
 after the previous same-side event. Forward returns use the adjusted close 21 and 63 trading days later.</div></div>
 <div class="panel"><h3>MATCH AGAINST THE LIVE PAGE</h3><pre style="font-size:11.5px;white-space:pre-wrap">{
  &quot;SMH&quot;: {
-  &quot;SMH&quot;: &quot;251 of 252&quot;,
-  &quot;PPO (12,26)&quot;: &quot;251 of 252&quot;,
-  &quot;Signal (9)&quot;: &quot;251 of 252&quot;,
-  &quot;20-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;65-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;200-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;Rel PPO vs SPX&quot;: &quot;251 of 252&quot;,
-  &quot;z-score&quot;: &quot;521 of 1255 within 0.0015&quot;,
+  &quot;SMH&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;Rel PPO vs SPX&quot;: &quot;252 of 252&quot;,
+  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
     &quot;Bearish&quot;,
-    &quot;20D: -5.3% \u00b7 65D: -20.3% \u00b7 200D: -21.4%&quot;
+    &quot;20D: -6.3% \u00b7 65D: -21.3% \u00b7 200D: -22.3%&quot;
    ],
    [
     &quot;Momentum Z (SMH)&quot;,
-    &quot;-2.14\u03c3&quot;,
-    &quot;Improving (\u25b2 10d) \u00b7 1th pct \u00b7 PPO -4.67%&quot;
+    &quot;-2.17\u03c3&quot;,
+    &quot;Lagging (\u25bc 0d) \u00b7 1th pct \u00b7 PPO -4.76%&quot;
    ],
    [
     &quot;Rel. PPO vs SPX&quot;,
-    &quot;-2.98%&quot;,
-    &quot;65D Range Pos: 6%&quot;
+    &quot;-3.00%&quot;,
+    &quot;65D Range Pos: 4%&quot;
    ],
    [
     &quot;1M / 3M Return&quot;,
-    &quot;-14.9% / -24.0%&quot;,
-    &quot;Latest: 414.39&quot;
+    &quot;-15.9% / -24.9%&quot;,
+    &quot;Latest: 409.58&quot;
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -2.13,
-   &quot;ppo&quot;: -4.65,
+   &quot;z&quot;: -2.17,
+   &quot;ppo&quot;: -4.76,
    &quot;trend&quot;: &quot;Bearish&quot;,
-   &quot;quadrant&quot;: &quot;Improving&quot;,
-   &quot;days&quot;: 9,
-   &quot;rel&quot;: -3.11,
-   &quot;range65&quot;: 6,
-   &quot;ret21&quot;: -17.3,
-   &quot;ret63&quot;: -23.5
+   &quot;quadrant&quot;: &quot;Lagging&quot;,
+   &quot;days&quot;: 0,
+   &quot;rel&quot;: -3.0,
+   &quot;range65&quot;: 4,
+   &quot;ret21&quot;: -15.9,
+   &quot;ret63&quot;: -24.9
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
@@ -133,45 +133,45 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
   }
  },
  &quot;SMH/XLV&quot;: {
-  &quot;SMH/XLV&quot;: &quot;251 of 252&quot;,
-  &quot;PPO (12,26)&quot;: &quot;251 of 252&quot;,
-  &quot;Signal (9)&quot;: &quot;251 of 252&quot;,
-  &quot;20-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;65-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;200-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;z-score&quot;: &quot;587 of 1255 within 0.0015&quot;,
+  &quot;SMH/XLV&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
     &quot;Bearish&quot;,
-    &quot;20D: -2.5% \u00b7 65D: -20.2% \u00b7 200D: -28.4%&quot;
+    &quot;20D: -3.2% \u00b7 65D: -20.8% \u00b7 200D: -28.8%&quot;
    ],
    [
     &quot;Momentum Z (SMH/XLV)&quot;,
-    &quot;-1.93\u03c3&quot;,
-    &quot;Improving (\u25b2 11d) \u00b7 1th pct \u00b7 PPO -4.46%&quot;
+    &quot;-1.95\u03c3&quot;,
+    &quot;Improving (\u25b2 11d) \u00b7 1th pct \u00b7 PPO -4.51%&quot;
    ],
    [
     &quot;65D Range Position&quot;,
-    &quot;6%&quot;,
+    &quot;5%&quot;,
     &quot;Within trailing quarterly H/L&quot;
    ],
    [
     &quot;1M / 3M Return&quot;,
-    &quot;-9.0% / -28.2%&quot;,
-    &quot;Latest: 2.34&quot;
+    &quot;-9.7% / -28.7%&quot;,
+    &quot;Latest: 2.33&quot;
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -2.01,
-   &quot;ppo&quot;: -4.66,
+   &quot;z&quot;: -1.95,
+   &quot;ppo&quot;: -4.51,
    &quot;trend&quot;: &quot;Bearish&quot;,
    &quot;quadrant&quot;: &quot;Improving&quot;,
-   &quot;days&quot;: 10,
+   &quot;days&quot;: 11,
    &quot;rel&quot;: null,
-   &quot;range65&quot;: 4,
-   &quot;ret21&quot;: -12.9,
-   &quot;ret63&quot;: -28.4
+   &quot;range65&quot;: 5,
+   &quot;ret21&quot;: -9.7,
+   &quot;ret63&quot;: -28.7
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
