@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-16 20:56 ET",
+  "checked_at": "2026-12-16 22:17 ET",
   "result": {
    "pivot_algorithm_on_page_series": "4 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -35,20 +35,20 @@
     {
      "case": "1Y/1D/0.08",
      "page": 94,
-     "replica": 96,
+     "replica": 97,
      "common": 90,
-     "match_pct": 90.0
+     "match_pct": 89.11
     },
     {
      "case": "1Y/5D/0.25",
      "page": 30,
-     "replica": 29,
-     "common": 28,
-     "match_pct": 90.32
+     "replica": 30,
+     "common": 29,
+     "match_pct": 93.55
     }
    ],
-   "daily_vvix_match": "499 of 499 days",
-   "daily_vix_match": "481 of 499 days",
+   "daily_vvix_match": "499 of 500 days",
+   "daily_vix_match": "482 of 500 days",
    "intraday_markers": {
     "page": [
      [
@@ -104,9 +104,9 @@
      "vvix": 105.82
     },
     "replica": {
-     "date": "2026-12-15",
-     "vix": 25.4,
-     "vvix": 105.82
+     "date": "2026-12-16",
+     "vix": 23.77,
+     "vvix": 99.89
     }
    },
    "page_live_headline": {
@@ -117,7 +117,7 @@
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-16 20:56 ET",
+  "checked_at": "2026-12-16 22:17 ET",
   "result": {
    "residual_series": "500 of 501 common days within 0.0015 (page has 515 days from 2024-11-26, replica has 501 from 2024-12-17)",
    "residual_mismatch_days": [
@@ -250,7 +250,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-16 20:56 ET",
+  "checked_at": "2026-12-16 22:17 ET",
   "result": {
    "dma20_5y": {
     "match": "5503 of 7016 days within 0.0015",
@@ -296,7 +296,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-16 20:56 ET",
+  "checked_at": "2026-12-16 22:17 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -306,7 +306,7 @@
     "65-DMA": "252 of 252",
     "200-DMA": "252 of 252",
     "Rel PPO vs SPX": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "z-score": "524 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -330,15 +330,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -2.17,
-     "ppo": -4.76,
+     "z": -2.02,
+     "ppo": -4.39,
      "trend": "Bearish",
-     "quadrant": "Lagging",
+     "quadrant": "Improving",
      "days": 0,
-     "rel": -3.0,
-     "range65": 4,
-     "ret21": -15.9,
-     "ret63": -24.9
+     "rel": -2.54,
+     "range65": 14,
+     "ret21": -6.4,
+     "ret63": -22.9
     },
     "extreme_stats": {
      "page": [
@@ -395,13 +395,13 @@
        "events": 5,
        "mature_21d": 4,
        "pending_21d": 1,
-       "avg_21d_pct": 3.87,
-       "median_21d_pct": 2.67,
+       "avg_21d_pct": 9.53,
+       "median_21d_pct": 10.33,
        "pos_rate_21d_pct": 75.0,
        "mature_63d": 3,
        "pending_63d": 2,
-       "avg_63d_pct": 25.86,
-       "median_63d_pct": 12.33,
+       "avg_63d_pct": 34.82,
+       "median_63d_pct": 32.67,
        "pos_rate_63d_pct": 100.0
       }
      ]
@@ -414,7 +414,7 @@
     "20-DMA": "252 of 252",
     "65-DMA": "252 of 252",
     "200-DMA": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "z-score": "672 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -438,15 +438,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -1.95,
-     "ppo": -4.51,
+     "z": -1.72,
+     "ppo": -3.94,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 11,
+     "days": 12,
      "rel": null,
-     "range65": 5,
-     "ret21": -9.7,
-     "ret63": -28.7
+     "range65": 13,
+     "ret21": -0.3,
+     "ret63": -26.5
     },
     "extreme_stats": {
      "page": [
@@ -737,7 +737,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-16 20:57 ET",
+  "checked_at": "2026-12-16 22:17 ET",
   "result": {
    "page_as_of": "2026-12-16",
    "compared_with": "live endpoint",
@@ -923,16 +923,12 @@
      "nav_replica": 900249432.01
     },
     "KMLM": {
-     "roots_matching": "22 of 22",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 465437079.0,
-     "nav_replica": 465437079.0
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-16, page holdings dated 2026-12-15"
     }
    },
-   "history_points_matching": "610 of 703",
-   "history_match_pct": 86.77,
+   "history_points_matching": "632 of 725",
+   "history_match_pct": 87.17,
    "history_mismatch_examples": [
     [
      "2026-12-04",
@@ -1019,8 +1015,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "128 of 154",
-   "match_pct": 83.12
+   "all_funds_roots_matching": "106 of 132",
+   "match_pct": 80.3
   }
  }
 }

@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-16",
- "latest_is_live": true,
- "ratio": 4.2154,
- "vix": 23.72,
- "vvix": 99.99,
+ "latest_is_live": false,
+ "ratio": 4.2024,
+ "vix": 23.77,
+ "vvix": 99.89,
  "regime": "Elevated Risk (<= 5.2)",
  "regime_tone": "bear",
  "position": "Short Stocks / Long VIX",
@@ -16,7 +16,7 @@
   "vvix": 99.33,
   "vix": 20.73,
   "regime": "Elevated Risk (<= 5.2)",
-  "fwd_5d_vix_chg_pct": 14.42
+  "fwd_5d_vix_chg_pct": 14.66
  },
  "intraday": {
   "session": "2026-12-15 to 2026-12-16",
@@ -53,12 +53,7 @@
    }
   ]
  },
- "live_point": {
-  "date": "2026-12-16",
-  "vix": 23.719999313354492,
-  "vvix": 99.98999786376953,
-  "time": "2026-12-16 15:55 ET"
- },
+ "live_point": null,
  "params": {
   "range": "1Y",
   "pivot_order": 2,

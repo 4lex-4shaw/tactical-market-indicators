@@ -14,7 +14,7 @@ th{color:#646F6C}td.n,th.n{text-align:right}.meth{font-size:12.5px;line-height:1
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head><body>
 <div class="nav"><a href="../index.html">All indicators</a></div>
 <h1>Momentum Study</h1><div class="sub">Studies built by this replica. Edit QUERIES in indicators/momentum_study.py to add tickers or ratios.</div>
-<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -2.17, Stretched Low, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -1.95, Bottoming / Turning, Bearish trend</li></ul></div>
+<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -2.02, Bottoming / Turning, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -1.72, Bottoming / Turning, Bearish trend</li></ul></div>
 <div class="panel"><h3>METHODOLOGY</h3><div class="meth">Prices are Yahoo adjusted closes over the last 12 years. PPO(12,26) = (EMA12 - EMA26) / EMA26 x 100 with EMAs seeded on the first close
 (no bias adjustment). Signal is the 9-day EMA of PPO and the histogram is PPO minus Signal. A cross is a sign change of the histogram. Relative momentum is the
 PPO of the ticker's adjusted close divided by the S&amp;P 500 close. The z-score standardizes PPO over the last 5 calendar years with the sample mean and
@@ -31,7 +31,7 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
   &quot;65-DMA&quot;: &quot;252 of 252&quot;,
   &quot;200-DMA&quot;: &quot;252 of 252&quot;,
   &quot;Rel PPO vs SPX&quot;: &quot;252 of 252&quot;,
-  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
+  &quot;z-score&quot;: &quot;524 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
@@ -55,15 +55,15 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -2.17,
-   &quot;ppo&quot;: -4.76,
+   &quot;z&quot;: -2.02,
+   &quot;ppo&quot;: -4.39,
    &quot;trend&quot;: &quot;Bearish&quot;,
-   &quot;quadrant&quot;: &quot;Lagging&quot;,
+   &quot;quadrant&quot;: &quot;Improving&quot;,
    &quot;days&quot;: 0,
-   &quot;rel&quot;: -3.0,
-   &quot;range65&quot;: 4,
-   &quot;ret21&quot;: -15.9,
-   &quot;ret63&quot;: -24.9
+   &quot;rel&quot;: -2.54,
+   &quot;range65&quot;: 14,
+   &quot;ret21&quot;: -6.4,
+   &quot;ret63&quot;: -22.9
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
@@ -120,13 +120,13 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
      &quot;events&quot;: 5,
      &quot;mature_21d&quot;: 4,
      &quot;pending_21d&quot;: 1,
-     &quot;avg_21d_pct&quot;: 3.87,
-     &quot;median_21d_pct&quot;: 2.67,
+     &quot;avg_21d_pct&quot;: 9.53,
+     &quot;median_21d_pct&quot;: 10.33,
      &quot;pos_rate_21d_pct&quot;: 75.0,
      &quot;mature_63d&quot;: 3,
      &quot;pending_63d&quot;: 2,
-     &quot;avg_63d_pct&quot;: 25.86,
-     &quot;median_63d_pct&quot;: 12.33,
+     &quot;avg_63d_pct&quot;: 34.82,
+     &quot;median_63d_pct&quot;: 32.67,
      &quot;pos_rate_63d_pct&quot;: 100.0
     }
    ]
@@ -139,7 +139,7 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
   &quot;20-DMA&quot;: &quot;252 of 252&quot;,
   &quot;65-DMA&quot;: &quot;252 of 252&quot;,
   &quot;200-DMA&quot;: &quot;252 of 252&quot;,
-  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
+  &quot;z-score&quot;: &quot;672 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
@@ -163,15 +163,15 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -1.95,
-   &quot;ppo&quot;: -4.51,
+   &quot;z&quot;: -1.72,
+   &quot;ppo&quot;: -3.94,
    &quot;trend&quot;: &quot;Bearish&quot;,
    &quot;quadrant&quot;: &quot;Improving&quot;,
-   &quot;days&quot;: 11,
+   &quot;days&quot;: 12,
    &quot;rel&quot;: null,
-   &quot;range65&quot;: 5,
-   &quot;ret21&quot;: -9.7,
-   &quot;ret63&quot;: -28.7
+   &quot;range65&quot;: 13,
+   &quot;ret21&quot;: -0.3,
+   &quot;ret63&quot;: -26.5
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
