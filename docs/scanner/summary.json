@@ -1012,6 +1012,23 @@
     "close": 0.4813
    },
    {
+    "query": "RTY/NDX",
+    "stage": "Mid-Move Bear",
+    "trend": "Bearish",
+    "quadrant": "Weakening (13d)",
+    "z": 0.23,
+    "dz5": -0.92,
+    "zpk10": 1.36,
+    "ztr10": 0.23,
+    "ppo": 0.03,
+    "hist": -0.62,
+    "rel": null,
+    "r5": -4.67,
+    "r21": -2.72,
+    "r63": 0.88,
+    "close": 0.0973
+   },
+   {
     "query": "SPLV/SPHB",
     "stage": "Mid-Move Bear",
     "trend": "Neutral / Transition",
@@ -1027,23 +1044,6 @@
     "r21": -6.14,
     "r63": 14.21,
     "close": 0.5707
-   },
-   {
-    "query": "RTY/NDX",
-    "stage": "Mid-Move Bear",
-    "trend": "Bearish",
-    "quadrant": "Weakening (12d)",
-    "z": 0.54,
-    "dz5": -0.65,
-    "zpk10": 1.36,
-    "ztr10": 0.54,
-    "ppo": 0.35,
-    "hist": -0.45,
-    "rel": null,
-    "r5": -2.51,
-    "r21": -1.55,
-    "r63": 1.72,
-    "close": 0.0993
    },
    {
     "query": "IWM/QQQ",
