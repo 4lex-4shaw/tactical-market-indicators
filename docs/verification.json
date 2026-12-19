@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-18 19:58 ET",
+  "checked_at": "2026-12-18 21:19 ET",
   "result": {
    "residual_series": "501 of 502 common days within 0.0015 (page has 517 days from 2024-11-26, replica has 502 from 2024-12-18)",
    "residual_mismatch_days": [
@@ -136,7 +136,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-18 19:58 ET",
+  "checked_at": "2026-12-18 21:19 ET",
   "result": {
    "dma20_5y": {
     "match": "5505 of 7018 days within 0.0015",
@@ -182,17 +182,17 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-18 19:58 ET",
+  "checked_at": "2026-12-18 21:19 ET",
   "result": {
    "SMH": {
-    "SMH": "252 of 252",
-    "PPO (12,26)": "252 of 252",
-    "Signal (9)": "252 of 252",
-    "20-DMA": "252 of 252",
-    "65-DMA": "252 of 252",
-    "200-DMA": "252 of 252",
-    "Rel PPO vs SPX": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "SMH": "251 of 252",
+    "PPO (12,26)": "251 of 252",
+    "Signal (9)": "251 of 252",
+    "20-DMA": "251 of 252",
+    "65-DMA": "251 of 252",
+    "200-DMA": "251 of 252",
+    "Rel PPO vs SPX": "251 of 252",
+    "z-score": "940 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -216,15 +216,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -1.26,
-     "ppo": -2.52,
+     "z": -1.61,
+     "ppo": -3.38,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 2,
-     "rel": -1.19,
-     "range65": 30,
-     "ret21": 2.4,
-     "ret63": -21.0
+     "days": 1,
+     "rel": -1.75,
+     "range65": 29,
+     "ret21": 1.8,
+     "ret63": -18.3
     },
     "extreme_stats": {
      "page": [
@@ -294,13 +294,13 @@
     }
    },
    "SMH/XLV": {
-    "SMH/XLV": "252 of 252",
-    "PPO (12,26)": "252 of 252",
-    "Signal (9)": "252 of 252",
-    "20-DMA": "252 of 252",
-    "65-DMA": "252 of 252",
-    "200-DMA": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "SMH/XLV": "251 of 252",
+    "PPO (12,26)": "251 of 252",
+    "Signal (9)": "251 of 252",
+    "20-DMA": "251 of 252",
+    "65-DMA": "251 of 252",
+    "200-DMA": "251 of 252",
+    "z-score": "1243 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -324,15 +324,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -0.92,
-     "ppo": -1.93,
+     "z": -1.28,
+     "ppo": -2.84,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 14,
+     "days": 13,
      "rel": null,
-     "range65": 25,
-     "ret21": 4.2,
-     "ret63": -25.0
+     "range65": 24,
+     "ret21": 6.0,
+     "ret63": -22.9
     },
     "extreme_stats": {
      "page": [
@@ -571,7 +571,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-18 19:59 ET",
+  "checked_at": "2026-12-18 21:20 ET",
   "result": {
    "page_as_of": "2026-12-18",
    "compared_with": "live endpoint",
