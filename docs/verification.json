@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-21 21:58 ET",
+  "checked_at": "2026-12-21 23:02 ET",
   "result": {
    "residual_series": "499 of 500 common days within 0.0015 (page has 518 days from 2024-11-26, replica has 500 from 2024-12-23)",
    "residual_mismatch_days": [
@@ -132,7 +132,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-21 21:58 ET",
+  "checked_at": "2026-12-21 23:02 ET",
   "result": {
    "dma20_5y": {
     "match": "5506 of 7019 days within 0.0015",
@@ -178,7 +178,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-21 21:58 ET",
+  "checked_at": "2026-12-21 23:02 ET",
   "result": {
    "SMH": {
     "SMH": "251 of 251",
@@ -400,7 +400,7 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-21 21:59 ET",
+  "checked_at": "2026-12-21 23:02 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-21",
@@ -970,7 +970,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-21 22:00 ET",
+  "checked_at": "2026-12-21 23:02 ET",
   "result": {
    "page_as_of": "2026-12-18",
    "compared_with": "live endpoint",
@@ -989,7 +989,7 @@
     },
     "RSST": {
      "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2026-12-18"
+     "reason": "replica holdings file dated 2026-12-21, page holdings dated 2026-12-18"
     },
     "AHLT": {
      "roots_matching": "0 of 25",
