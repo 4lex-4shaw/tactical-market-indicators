@@ -3,20 +3,20 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-18 21:19 ET",
+  "checked_at": "2026-12-21 21:58 ET",
   "result": {
-   "residual_series": "501 of 502 common days within 0.0015 (page has 517 days from 2024-11-26, replica has 502 from 2024-12-18)",
+   "residual_series": "499 of 500 common days within 0.0015 (page has 518 days from 2024-11-26, replica has 500 from 2024-12-23)",
    "residual_mismatch_days": [
-    "2026-12-18"
+    "2026-12-21"
    ],
    "bands_on_page_series": {
     "page": [
-     8.644,
-     -4.376
+     8.642,
+     -4.518
     ],
     "replica_formula": [
-     8.644,
-     -4.376
+     8.642,
+     -4.519
     ]
    },
    "signal_logic_on_page_series": "8 of 8 signals identical",
@@ -39,7 +39,7 @@
       "bull"
      ],
      [
-      "2026-09-28",
+      "2026-09-29",
       "bear"
      ],
      [
@@ -57,10 +57,6 @@
     ],
     "replica": [
      [
-      "2024-12-18",
-      "bull"
-     ],
-     [
       "2025-03-06",
       "bull"
      ],
@@ -73,7 +69,7 @@
       "bull"
      ],
      [
-      "2026-09-28",
+      "2026-09-29",
       "bear"
      ],
      [
@@ -89,14 +85,14 @@
       "bear"
      ]
     ],
-    "common": 8,
-    "match_pct": 100.0
+    "common": 7,
+    "match_pct": 87.5
    },
    "kpis": {
     "page": {
      "Current Residual": [
-      "-7.74",
-      "0th pct \u00b7 \u03b2=8.63"
+      "-6.84",
+      "1th pct \u00b7 \u03b2=8.42"
      ],
      "Bull (\u226598th) 63d Fwd": [
       "+8.5%",
@@ -107,124 +103,124 @@
       "No mature signals"
      ],
      "Full-History HAC T-Stat": [
-      "3.53",
-      "Corr: 39.0% (n=454)"
+      "3.54",
+      "Corr: 39.1% (n=455)"
      ]
     },
     "replica": {
-     "residual": -7.498,
+     "residual": -7.243,
      "percentile": 0.0,
-     "beta": 8.38,
-     "hac_t": 3.03,
-     "corr": 36.3,
-     "n": 439,
+     "beta": 8.21,
+     "hac_t": 3.4,
+     "corr": 38.8,
+     "n": 437,
      "bull": {
-      "n": 4,
-      "avg": 8.49,
+      "n": 3,
+      "avg": 11.91,
       "wins": 3,
-      "losses": 1,
+      "losses": 0,
       "avg_win": 11.91,
-      "avg_loss": -1.78
+      "avg_loss": null
      },
      "bear": null,
      "bands": [
-      8.666,
-      -4.501
+      8.555,
+      -4.568
      ]
     }
    }
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-18 21:19 ET",
+  "checked_at": "2026-12-21 21:58 ET",
   "result": {
    "dma20_5y": {
-    "match": "5505 of 7018 days within 0.0015",
+    "match": "5506 of 7019 days within 0.0015",
     "match_pct": 78.44,
     "last_mismatch": "2006-11-22",
     "page_first": "1999-01-27"
    },
-   "50-DMA": "7018 of 7018 days within 0.01",
-   "200-DMA": "7018 of 7018 days within 0.01",
-   "S&P 500": "7018 of 7018 days within 0.01",
+   "50-DMA": "7019 of 7019 days within 0.01",
+   "200-DMA": "7019 of 7019 days within 0.01",
+   "S&P 500": "7019 of 7019 days within 0.01",
    "page_kpis": {
     "Trend Regime": [
      "Bearish",
-     "200-DMA 20d slope: +31.4 pts"
+     "200-DMA 20d slope: +33.9 pts"
     ],
     "Tactical Oscillator": [
-     "+0.74\u03c3",
+     "+0.92\u03c3",
      "NEUTRAL \u00b7 SPX 20-DMA (5Y MAD)"
     ],
     "vs. 50-DMA": [
-     "-1.85%",
-     "50-DMA: 7,439.02"
+     "-1.09%",
+     "50-DMA: 7,429.77"
     ],
     "vs. 200-DMA": [
-     "-1.06%",
-     "200-DMA: 7,379.41"
+     "-0.45%",
+     "200-DMA: 7,382.46"
     ]
    },
    "roc5_z": {
-    "match": "7320 of 7320 days within 0.0015",
+    "match": "7321 of 7321 days within 0.0015",
     "match_pct": 100.0,
     "last_mismatch": null,
     "page_first": "1997-11-12"
    },
    "replica_latest": {
     "trend": "Bearish",
-    "osc": 0.742,
-    "slope": 31.4,
-    "vs50": -1.85,
-    "vs200": -1.06,
-    "as_of": "2026-12-18"
+    "osc": 0.918,
+    "slope": 33.9,
+    "vs50": -1.09,
+    "vs200": -0.45,
+    "as_of": "2026-12-21"
    }
   }
  },
  "momentum": {
-  "checked_at": "2026-12-18 21:19 ET",
+  "checked_at": "2026-12-21 21:58 ET",
   "result": {
    "SMH": {
-    "SMH": "251 of 252",
-    "PPO (12,26)": "251 of 252",
-    "Signal (9)": "251 of 252",
-    "20-DMA": "251 of 252",
-    "65-DMA": "251 of 252",
-    "200-DMA": "251 of 252",
-    "Rel PPO vs SPX": "251 of 252",
-    "z-score": "940 of 1255 within 0.0015",
+    "SMH": "251 of 251",
+    "PPO (12,26)": "251 of 251",
+    "Signal (9)": "251 of 251",
+    "20-DMA": "251 of 251",
+    "65-DMA": "251 of 251",
+    "200-DMA": "251 of 251",
+    "Rel PPO vs SPX": "251 of 251",
+    "z-score": "1255 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
       "Bearish",
-      "20D: +7.6% \u00b7 65D: -8.8% \u00b7 200D: -10.9%"
+      "20D: +6.0% \u00b7 65D: -9.2% \u00b7 200D: -11.6%"
      ],
      [
       "Momentum Z (SMH)",
-      "-1.26\u03c3",
-      "Improving (\u25b2 2d) \u00b7 7th pct \u00b7 PPO -2.52%"
+      "-1.00\u03c3",
+      "Improving (\u25b2 3d) \u00b7 11th pct \u00b7 PPO -1.87%"
      ],
      [
       "Rel. PPO vs SPX",
-      "-1.19%",
-      "65D Range Pos: 30%"
+      "-0.86%",
+      "65D Range Pos: 29%"
      ],
      [
       "1M / 3M Return",
-      "+2.4% / -21.0%",
-      "Latest: 470.61"
+      "+4.4% / -23.1%",
+      "Latest: 465.93"
      ]
     ],
     "replica_latest": {
-     "z": -1.61,
-     "ppo": -3.38,
+     "z": -1.0,
+     "ppo": -1.87,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 1,
-     "rel": -1.75,
+     "days": 3,
+     "rel": -0.86,
      "range65": 29,
-     "ret21": 1.8,
-     "ret63": -18.3
+     "ret21": 4.4,
+     "ret63": -23.1
     },
     "extreme_stats": {
      "page": [
@@ -294,45 +290,45 @@
     }
    },
    "SMH/XLV": {
-    "SMH/XLV": "251 of 252",
-    "PPO (12,26)": "251 of 252",
-    "Signal (9)": "251 of 252",
-    "20-DMA": "251 of 252",
-    "65-DMA": "251 of 252",
-    "200-DMA": "251 of 252",
-    "z-score": "1243 of 1255 within 0.0015",
+    "SMH/XLV": "251 of 251",
+    "PPO (12,26)": "251 of 251",
+    "Signal (9)": "251 of 251",
+    "20-DMA": "251 of 251",
+    "65-DMA": "251 of 251",
+    "200-DMA": "251 of 251",
+    "z-score": "1255 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
       "Bearish",
-      "20D: +9.5% \u00b7 65D: -9.1% \u00b7 200D: -19.2%"
+      "20D: +7.4% \u00b7 65D: -9.7% \u00b7 200D: -20.2%"
      ],
      [
       "Momentum Z (SMH/XLV)",
-      "-0.92\u03c3",
-      "Improving (\u25b2 14d) \u00b7 10th pct \u00b7 PPO -1.93%"
+      "-0.66\u03c3",
+      "Improving (\u25b2 15d) \u00b7 16th pct \u00b7 PPO -1.29%"
      ],
      [
       "65D Range Position",
-      "25%",
+      "23%",
       "Within trailing quarterly H/L"
      ],
      [
       "1M / 3M Return",
-      "+4.2% / -25.0%",
-      "Latest: 2.64"
+      "+3.6% / -26.9%",
+      "Latest: 2.62"
      ]
     ],
     "replica_latest": {
-     "z": -1.28,
-     "ppo": -2.84,
+     "z": -0.66,
+     "ppo": -1.29,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 13,
+     "days": 15,
      "rel": null,
-     "range65": 24,
-     "ret21": 6.0,
-     "ret63": -22.9
+     "range65": 23,
+     "ret21": 3.6,
+     "ret63": -26.9
     },
     "extreme_stats": {
      "page": [
@@ -404,20 +400,20 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-18 19:59 ET",
+  "checked_at": "2026-12-21 21:59 ET",
   "result": {
    "macro_etfs": {
-    "page_as_of": "2026-12-18",
+    "page_as_of": "2026-12-21",
     "compared_with": "live endpoint",
-    "rows_fully_matching": "40 of 49",
-    "field_match_pct": 91.4,
+    "rows_fully_matching": "18 of 49",
+    "field_match_pct": 66.18,
     "mismatched_rows": [
      [
-      "EEM",
+      "SPY",
       {
        "z_score": [
-        -1.51,
-        -1.26
+        -1.2,
+        -1.13
        ],
        "days_since_cross": [
         1,
@@ -426,11 +422,11 @@
       }
      ],
      [
-      "SPY",
+      "OIH",
       {
        "z_score": [
-        -1.44,
-        -1.44
+        -1.19,
+        -1.0
        ],
        "days_since_cross": [
         0,
@@ -442,60 +438,21 @@
       "EWJ",
       {
        "z_score": [
-        -1.27,
-        -1.19
+        -1.05,
+        -0.97
        ],
        "days_since_cross": [
-        0,
-        0
+        1,
+        1
        ]
       }
      ],
      [
-      "EFA",
+      "XLC",
       {
        "z_score": [
-        -1.49,
-        -1.36
-       ],
-       "days_since_cross": [
-        5,
-        5
-       ]
-      }
-     ],
-     [
-      "XLI",
-      {
-       "z_score": [
-        -0.77,
-        -0.8
-       ],
-       "days_since_cross": [
-        5,
-        5
-       ]
-      }
-     ],
-     [
-      "XHB",
-      {
-       "z_score": [
-        -0.72,
-        -0.74
-       ],
-       "days_since_cross": [
-        6,
-        6
-       ]
-      }
-     ],
-     [
-      "ITA",
-      {
-       "z_score": [
-        0.22,
-        0.25
+        0.88,
+        0.93
        ],
        "days_since_cross": [
         2,
@@ -504,15 +461,340 @@
       }
      ],
      [
+      "XLK",
+      {
+       "z_score": [
+        -0.87,
+        -0.85
+       ],
+       "days_since_cross": [
+        3,
+        3
+       ]
+      }
+     ],
+     [
+      "XLI",
+      {
+       "z_score": [
+        -0.7,
+        -0.63
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "QQQ",
+      {
+       "z_score": [
+        -0.55,
+        -0.52
+       ],
+       "days_since_cross": [
+        2,
+        2
+       ]
+      }
+     ],
+     [
+      "HYG",
+      {
+       "z_score": [
+        -0.52,
+        -0.26
+       ],
+       "days_since_cross": [
+        2,
+        2
+       ]
+      }
+     ],
+     [
+      "ITA",
+      {
+       "z_score": [
+        0.42,
+        0.44
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "XLRE",
+      {
+       "z_score": [
+        0.11,
+        0.29
+       ],
+       "days_since_cross": [
+        1,
+        1
+       ]
+      }
+     ],
+     [
+      "SPHB",
+      {
+       "z_score": [
+        -0.06,
+        -0.05
+       ],
+       "days_since_cross": [
+        3,
+        3
+       ]
+      }
+     ],
+     [
+      "XLE",
+      {
+       "z_score": [
+        -1.58,
+        -1.48
+       ],
+       "days_since_cross": [
+        6,
+        6
+       ]
+      }
+     ],
+     [
+      "DIA",
+      {
+       "z_score": [
+        -1.52,
+        -1.47
+       ],
+       "days_since_cross": [
+        7,
+        7
+       ]
+      }
+     ],
+     [
+      "XLB",
+      {
+       "z_score": [
+        -1.47,
+        -1.31
+       ],
+       "days_since_cross": [
+        7,
+        7
+       ]
+      }
+     ],
+     [
+      "EFA",
+      {
+       "z_score": [
+        -1.36,
+        -1.24
+       ],
+       "days_since_cross": [
+        6,
+        6
+       ]
+      }
+     ],
+     [
+      "RSP",
+      {
+       "z_score": [
+        -0.83,
+        -0.74
+       ],
+       "days_since_cross": [
+        7,
+        7
+       ]
+      }
+     ],
+     [
+      "GDX",
+      {
+       "z_score": [
+        -0.78,
+        -0.68
+       ],
+       "days_since_cross": [
+        3,
+        3
+       ]
+      }
+     ],
+     [
+      "TLT",
+      {
+       "z_score": [
+        0.38,
+        0.46
+       ],
+       "days_since_cross": [
+        1,
+        1
+       ]
+      }
+     ],
+     [
+      "IEF",
+      {
+       "z_score": [
+        0.38,
+        0.53
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "LQD",
+      {
+       "z_score": [
+        0.11,
+        0.27
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "KRE",
+      {
+       "z_score": [
+        -2.02,
+        -1.93
+       ],
+       "days_since_cross": [
+        24,
+        24
+       ]
+      }
+     ],
+     [
       "CIBR",
       {
        "z_score": [
-        1.7,
-        1.7
+        1.97,
+        1.98
        ],
        "days_since_cross": [
-        17,
-        17
+        18,
+        18
+       ]
+      }
+     ],
+     [
+      "SPLV",
+      {
+       "z_score": [
+        -1.34,
+        -1.28
+       ],
+       "days_since_cross": [
+        23,
+        23
+       ]
+      }
+     ],
+     [
+      "XLF",
+      {
+       "z_score": [
+        -1.25,
+        -1.18
+       ],
+       "days_since_cross": [
+        23,
+        23
+       ]
+      }
+     ],
+     [
+      "XLP",
+      {
+       "z_score": [
+        -1.09,
+        -0.82
+       ],
+       "days_since_cross": [
+        23,
+        23
+       ]
+      }
+     ],
+     [
+      "XHB",
+      {
+       "z_score": [
+        -0.87,
+        -0.84
+       ],
+       "days_since_cross": [
+        9,
+        7
+       ]
+      }
+     ],
+     [
+      "XRT",
+      {
+       "z_score": [
+        -0.81,
+        -0.74
+       ],
+       "days_since_cross": [
+        24,
+        24
+       ]
+      }
+     ],
+     [
+      "RSPS",
+      {
+       "z_score": [
+        -0.75,
+        -0.69
+       ],
+       "days_since_cross": [
+        22,
+        22
+       ]
+      }
+     ],
+     [
+      "XLU",
+      {
+       "z_score": [
+        -0.69,
+        -0.52
+       ],
+       "days_since_cross": [
+        10,
+        9
+       ]
+      }
+     ],
+     [
+      "XLY",
+      {
+       "z_score": [
+        -0.31,
+        -0.27
+       ],
+       "days_since_cross": [
+        10,
+        10
        ]
       }
      ],
@@ -520,12 +802,12 @@
       "IHI",
       {
        "z_score": [
-        -0.18,
-        -0.13
+        -0.1,
+        -0.06
        ],
        "days_since_cross": [
-        23,
-        23
+        24,
+        24
        ]
       }
      ]
@@ -540,21 +822,138 @@
     }
    },
    "ratios": {
-    "page_as_of": "2026-12-18",
+    "page_as_of": "2026-12-21",
     "compared_with": "live endpoint",
-    "rows_fully_matching": "15 of 16",
-    "field_match_pct": 96.15,
+    "rows_fully_matching": "6 of 16",
+    "field_match_pct": 70.19,
     "mismatched_rows": [
+     [
+      "RSP/SPY",
+      {
+       "z_score": [
+        0.8,
+        0.83
+       ],
+       "days_since_cross": [
+        15,
+        15
+       ]
+      }
+     ],
+     [
+      "XLK/XLP",
+      {
+       "z_score": [
+        -0.33,
+        -0.44
+       ],
+       "days_since_cross": [
+        15,
+        15
+       ]
+      }
+     ],
+     [
+      "HYG/TLT",
+      {
+       "z_score": [
+        -0.81,
+        -0.76
+       ],
+       "days_since_cross": [
+        1,
+        1
+       ]
+      }
+     ],
+     [
+      "XLY/XLP",
+      {
+       "z_score": [
+        0.3,
+        0.19
+       ],
+       "days_since_cross": [
+        5,
+        4
+       ]
+      }
+     ],
+     [
+      "GLD/SPY",
+      {
+       "z_score": [
+        -0.36,
+        -0.4
+       ],
+       "days_since_cross": [
+        0,
+        0
+       ]
+      }
+     ],
      [
       "EEM/SPY",
       {
        "z_score": [
-        -0.36,
-        -0.02
+        -0.09,
+        -0.17
        ],
        "days_since_cross": [
-        18,
-        18
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "KRE/XLF",
+      {
+       "z_score": [
+        -1.94,
+        -1.88
+       ],
+       "days_since_cross": [
+        17,
+        17
+       ]
+      }
+     ],
+     [
+      "SPLV/SPHB",
+      {
+       "z_score": [
+        -0.58,
+        -0.56
+       ],
+       "days_since_cross": [
+        15,
+        15
+       ]
+      }
+     ],
+     [
+      "IWM/QQQ",
+      {
+       "z_score": [
+        -0.26,
+        -0.3
+       ],
+       "days_since_cross": [
+        15,
+        15
+       ]
+      }
+     ],
+     [
+      "RSPS/RSP",
+      {
+       "z_score": [
+        0.14,
+        0.11
+       ],
+       "days_since_cross": [
+        15,
+        15
        ]
       }
      ]
@@ -563,15 +962,15 @@
      "total": 16,
      "peaked": 2,
      "bottoming": 2,
-     "fresh_turns": 3,
+     "fresh_turns": 5,
      "stretched": 1,
-     "mid_move": 8
+     "mid_move": 6
     }
    }
   }
  },
  "cta": {
-  "checked_at": "2026-12-18 21:20 ET",
+  "checked_at": "2026-12-21 22:00 ET",
   "result": {
    "page_as_of": "2026-12-18",
    "compared_with": "live endpoint",
@@ -581,24 +980,16 @@
      "match_pct": 100.0,
      "mismatches": [],
      "roots_only_in_replica": [],
-     "nav_page": 5370000000.0,
-     "nav_replica": 5460000000.0
+     "nav_page": 5570000000.0,
+     "nav_replica": 5570000000.0
     },
     "HFMF": {
-     "roots_matching": "34 of 34",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 23068800.0,
-     "nav_replica": 23068800.0
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-21, page holdings dated 2026-12-18"
     },
     "RSST": {
-     "roots_matching": "33 of 33",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 537731730.0,
-     "nav_replica": 537731730.0
+     "status": "not compared",
+     "reason": "replica holdings file dated None, page holdings dated 2026-12-18"
     },
     "AHLT": {
      "roots_matching": "0 of 25",
@@ -606,161 +997,149 @@
      "mismatches": [
       [
        "6E",
-       -209.82,
-       -45.9
+       -206.55,
+       -45.45
       ],
       [
        "6C",
-       -185.04,
-       -40.48
+       -183.44,
+       -40.36
       ],
       [
        "6J",
-       -152.97,
-       -33.46
+       -151.23,
+       -33.28
       ],
       [
        "6B",
-       -144.15,
-       -31.53
+       -142.61,
+       -31.38
       ],
       [
        "ZF",
-       -138.08,
-       -30.2
+       -136.63,
+       -30.06
       ],
       [
        "ZN",
-       -137.68,
-       -30.12
+       -136.23,
+       -29.98
       ],
       [
        "6A",
-       -98.11,
-       -21.46
+       -97.46,
+       -21.44
       ],
       [
        "FGBM",
-       -75.36,
-       -16.49
+       -69.54,
+       -15.3
       ],
       [
        "GC",
-       -43.38,
-       -9.49
+       -43.23,
+       -9.51
       ],
       [
        "ZB",
-       -43.45,
-       -9.5
+       -42.98,
+       -9.46
       ],
       [
        "UB",
-       -36.27,
-       -7.93
+       -35.87,
+       -7.89
       ],
       [
        "FTSE",
-       34.91,
-       7.64
-      ],
-      [
-       "6S",
-       -25.58,
-       -5.6
+       33.29,
+       7.32
       ],
       [
        "RTY",
-       -22.56,
-       -4.93
+       -22.83,
+       -5.02
+      ],
+      [
+       "6S",
+       -25.29,
+       -5.56
       ],
       [
        "ES",
-       -18.74,
-       -4.1
+       -18.84,
+       -4.14
       ],
       [
        "FLG",
-       13.59,
-       2.97
+       15.81,
+       3.48
       ],
       [
        "SI",
-       -18.06,
-       -3.95
+       -17.64,
+       -3.88
       ],
       [
        "FDAX",
        17.53,
-       3.83
+       3.86
       ],
       [
        "HG",
-       -14.15,
-       -3.09
+       -14.27,
+       -3.14
       ],
       [
        "BZ",
-       13.18,
+       13.1,
        2.88
       ],
       [
        "NQ",
-       -10.0,
-       -2.19
+       -10.06,
+       -2.21
       ],
       [
        "TOPIX",
-       11.01,
+       10.96,
        2.41
       ],
       [
-       "FGBL",
-       -21.91,
-       -4.79
-      ],
-      [
        "CL",
-       10.02,
-       2.19
+       9.9,
+       2.18
       ],
       [
        "VG",
        7.73,
-       1.69
+       1.7
+      ],
+      [
+       "FGBL",
+       -17.26,
+       -3.8
       ]
      ],
      "roots_only_in_replica": [],
-     "nav_page": 38741215.88,
-     "nav_replica": 177105239.24
+     "nav_page": 39135398.35,
+     "nav_replica": 177858997.95
     },
     "ASMF": {
-     "roots_matching": "20 of 20",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 58302865.53,
-     "nav_replica": 58302865.53
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-21, page holdings dated 2026-12-18"
     },
     "CTA": {
-     "roots_matching": "10 of 10",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 867173850.66,
-     "nav_replica": 867173850.66
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-21, page holdings dated 2026-12-18"
     },
     "KMLM": {
-     "roots_matching": "22 of 22",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 475459259.0,
-     "nav_replica": 475459259.0
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-21, page holdings dated 2026-12-18"
     }
    },
-   "history_points_matching": "787 of 999",
-   "history_match_pct": 78.78,
+   "history_points_matching": "912 of 1183",
+   "history_match_pct": 77.09,
    "history_mismatch_examples": [
     [
      "2026-12-04",
@@ -847,8 +1226,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "129 of 154",
-   "match_pct": 83.77
+   "all_funds_roots_matching": "10 of 35",
+   "match_pct": 28.57
   }
  }
 }

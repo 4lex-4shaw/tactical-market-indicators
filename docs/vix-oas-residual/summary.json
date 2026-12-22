@@ -1,24 +1,24 @@
 {
- "as_of": "2026-12-18",
- "oas_as_of": "2026-12-17",
- "residual": -7.498,
- "beta": 8.38,
+ "as_of": "2026-12-21",
+ "oas_as_of": "2026-12-18",
+ "residual": -7.243,
+ "beta": 8.21,
  "percentile": 0.0,
- "bull_band": 8.666,
- "bear_band": -4.501,
- "mean": 0.691,
+ "bull_band": 8.555,
+ "bear_band": -4.568,
+ "mean": 0.633,
  "state": "BEAR",
- "status_label": "BEAR / LAST BEAR 13D",
- "hac_t_full": 3.03,
- "corr_full_pct": 36.3,
- "n_full": 439,
+ "status_label": "BEAR / LAST BEAR 14D",
+ "hac_t_full": 3.4,
+ "corr_full_pct": 38.8,
+ "n_full": 437,
  "bull_stats": {
-  "n": 4,
-  "avg": 8.49,
+  "n": 3,
+  "avg": 11.91,
   "wins": 3,
-  "losses": 1,
+  "losses": 0,
   "avg_win": 11.91,
-  "avg_loss": -1.78
+  "avg_loss": null
  },
  "bear_stats": null,
  "signals": [
@@ -47,10 +47,10 @@
    "status": "pending"
   },
   {
-   "date": "2026-09-28",
+   "date": "2026-09-29",
    "side": "bear",
-   "spx_close": 7683.69,
-   "indicator_value": -4.51,
+   "spx_close": 7670.84,
+   "indicator_value": -5.41,
    "fwd_63d_return_pct": null,
    "status": "pending"
   },
@@ -77,17 +77,9 @@
    "indicator_value": 8.67,
    "fwd_63d_return_pct": 3.5,
    "status": "win"
-  },
-  {
-   "date": "2024-12-18",
-   "side": "bull",
-   "spx_close": 5872.16,
-   "indicator_value": 12.22,
-   "fwd_63d_return_pct": -1.78,
-   "status": "loss"
   }
  ],
- "history_start": "2024-12-18",
+ "history_start": "2024-12-23",
  "params": {
   "window": 252,
   "bull_pct": 98,
