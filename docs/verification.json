@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-22 20:52 ET",
+  "checked_at": "2026-12-22 22:28 ET",
   "result": {
    "residual_series": "499 of 500 common days within 0.0015 (page has 519 days from 2024-11-26, replica has 500 from 2024-12-24)",
    "residual_mismatch_days": [
@@ -132,7 +132,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-22 20:52 ET",
+  "checked_at": "2026-12-22 22:28 ET",
   "result": {
    "dma20_5y": {
     "match": "5507 of 7020 days within 0.0015",
@@ -178,7 +178,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-22 20:52 ET",
+  "checked_at": "2026-12-22 22:28 ET",
   "result": {
    "SMH": {
     "SMH": "251 of 252",
@@ -400,7 +400,7 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-22 20:52 ET",
+  "checked_at": "2026-12-22 22:28 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-21",
@@ -996,7 +996,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-22 20:53 ET",
+  "checked_at": "2026-12-22 22:28 ET",
   "result": {
    "page_as_of": "2026-12-22",
    "compared_with": "live endpoint",
@@ -1018,8 +1018,12 @@
      "nav_replica": 23211252.0
     },
     "RSST": {
-     "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2026-12-22"
+     "roots_matching": "33 of 33",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 556184025.0,
+     "nav_replica": 556184025.0
     },
     "AHLT": {
      "roots_matching": "0 of 25",
@@ -1160,30 +1164,16 @@
      "reason": "replica holdings file dated 2026-12-22, page holdings dated 2026-12-18"
     },
     "CTA": {
-     "roots_matching": "11 of 12",
-     "match_pct": 91.67,
-     "mismatches": [
-      [
-       "ZN",
-       -163.31,
-       -163.2
-      ]
-     ],
-     "roots_only_in_replica": [],
-     "nav_page": 806835668.71,
-     "nav_replica": 806835668.71
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-22, page holdings dated 2026-12-21"
     },
     "KMLM": {
-     "roots_matching": "22 of 22",
-     "match_pct": 100.0,
-     "mismatches": [],
-     "roots_only_in_replica": [],
-     "nav_page": 448092074.0,
-     "nav_replica": 448092074.0
+     "status": "not compared",
+     "reason": "replica holdings file dated 2026-12-22, page holdings dated 2026-12-21"
     }
    },
-   "history_points_matching": "954 of 1284",
-   "history_match_pct": 74.3,
+   "history_points_matching": "986 of 1317",
+   "history_match_pct": 74.87,
    "history_mismatch_examples": [
     [
      "2026-12-04",
@@ -1270,8 +1260,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "77 of 103",
-   "match_pct": 74.76
+   "all_funds_roots_matching": "77 of 102",
+   "match_pct": 75.49
   }
  }
 }
