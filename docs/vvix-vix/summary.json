@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-23",
- "latest_is_live": true,
- "ratio": 5.1607,
- "vix": 15.81,
- "vvix": 81.59,
+ "latest_is_live": false,
+ "ratio": 5.1996,
+ "vix": 15.68,
+ "vvix": 81.53,
  "regime": "Elevated Risk (<= 5.2)",
  "regime_tone": "bear",
  "position": "Long Stocks / Short VIX",
@@ -48,12 +48,7 @@
    }
   ]
  },
- "live_point": {
-  "date": "2026-12-23",
-  "vix": 15.8100004196167,
-  "vvix": 81.58999633789062,
-  "time": "2026-12-23 15:55 ET"
- },
+ "live_point": null,
  "params": {
   "range": "1Y",
   "pivot_order": 2,

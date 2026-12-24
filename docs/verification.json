@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-23 21:02 ET",
+  "checked_at": "2026-12-23 22:24 ET",
   "result": {
    "residual_series": "500 of 501 common days within 0.0015 (page has 520 days from 2024-11-26, replica has 501 from 2024-12-24)",
    "residual_mismatch_days": [
@@ -91,7 +91,7 @@
    "kpis": {
     "page": {
      "Current Residual": [
-      "-8.03",
+      "-7.72",
       "0th pct \u00b7 \u03b2=8.08"
      ],
      "Bull (\u226598th) 63d Fwd": [
@@ -132,7 +132,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-23 21:02 ET",
+  "checked_at": "2026-12-23 22:24 ET",
   "result": {
    "dma20_5y": {
     "match": "5508 of 7021 days within 0.0015",
@@ -178,7 +178,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-23 21:02 ET",
+  "checked_at": "2026-12-23 22:24 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -188,7 +188,7 @@
     "65-DMA": "252 of 252",
     "200-DMA": "252 of 252",
     "Rel PPO vs SPX": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "z-score": "1234 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -212,15 +212,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -0.94,
-     "ppo": -1.75,
+     "z": -0.84,
+     "ppo": -1.49,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 4,
-     "rel": -0.94,
-     "range65": 19,
-     "ret21": 11.2,
-     "ret63": -26.0
+     "days": 5,
+     "rel": -0.92,
+     "range65": 23,
+     "ret21": -1.6,
+     "ret63": -24.6
     },
     "extreme_stats": {
      "page": [
@@ -296,7 +296,7 @@
     "20-DMA": "252 of 252",
     "65-DMA": "252 of 252",
     "200-DMA": "252 of 252",
-    "z-score": "1255 of 1255 within 0.0015",
+    "z-score": "1254 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -320,15 +320,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -0.62,
-     "ppo": -1.2,
+     "z": -0.55,
+     "ppo": -1.02,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 16,
+     "days": 17,
      "rel": null,
-     "range65": 15,
-     "ret21": 10.0,
-     "ret63": -30.3
+     "range65": 16,
+     "ret21": -2.2,
+     "ret63": -29.0
     },
     "extreme_stats": {
      "page": [
@@ -957,7 +957,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-23 21:02 ET",
+  "checked_at": "2026-12-23 22:24 ET",
   "result": {
    "page_as_of": "2026-12-23",
    "compared_with": "live endpoint",
