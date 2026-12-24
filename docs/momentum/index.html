@@ -14,7 +14,7 @@ th{color:#646F6C}td.n,th.n{text-align:right}.meth{font-size:12.5px;line-height:1
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head><body>
 <div class="nav"><a href="../index.html">All indicators</a></div>
 <h1>Momentum Study</h1><div class="sub">Studies built by this replica. Edit QUERIES in indicators/momentum_study.py to add tickers or ratios.</div>
-<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -1.00, Bottoming / Turning, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -0.66, Bottoming / Turning, Bearish trend</li></ul></div>
+<div class="panel"><h3>STUDIES</h3><ul><li><a href="SMH/index.html">SMH</a>: z -0.94, Bottoming / Turning, Bearish trend</li><li><a href="SMH_XLV/index.html">SMH/XLV</a>: z -0.62, Bottoming / Turning, Bearish trend</li></ul></div>
 <div class="panel"><h3>METHODOLOGY</h3><div class="meth">Prices are Yahoo adjusted closes over the last 12 years. PPO(12,26) = (EMA12 - EMA26) / EMA26 x 100 with EMAs seeded on the first close
 (no bias adjustment). Signal is the 9-day EMA of PPO and the histogram is PPO minus Signal. A cross is a sign change of the histogram. Relative momentum is the
 PPO of the ticker's adjusted close divided by the S&amp;P 500 close. The z-score standardizes PPO over the last 5 calendar years with the sample mean and
@@ -24,14 +24,14 @@ Leading (+,+), Weakening (+,-), Improving (-,+), Lagging (-,-). +/-2 sigma event
 after the previous same-side event. Forward returns use the adjusted close 21 and 63 trading days later.</div></div>
 <div class="panel"><h3>MATCH AGAINST THE LIVE PAGE</h3><pre style="font-size:11.5px;white-space:pre-wrap">{
  &quot;SMH&quot;: {
-  &quot;SMH&quot;: &quot;251 of 252&quot;,
-  &quot;PPO (12,26)&quot;: &quot;251 of 252&quot;,
-  &quot;Signal (9)&quot;: &quot;251 of 252&quot;,
-  &quot;20-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;65-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;200-DMA&quot;: &quot;251 of 252&quot;,
-  &quot;Rel PPO vs SPX&quot;: &quot;251 of 252&quot;,
-  &quot;z-score&quot;: &quot;1193 of 1255 within 0.0015&quot;,
+  &quot;SMH&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;Rel PPO vs SPX&quot;: &quot;252 of 252&quot;,
+  &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
@@ -55,15 +55,15 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -1.0,
-   &quot;ppo&quot;: -1.87,
+   &quot;z&quot;: -0.94,
+   &quot;ppo&quot;: -1.75,
    &quot;trend&quot;: &quot;Bearish&quot;,
    &quot;quadrant&quot;: &quot;Improving&quot;,
-   &quot;days&quot;: 3,
-   &quot;rel&quot;: -0.86,
-   &quot;range65&quot;: 29,
-   &quot;ret21&quot;: 4.4,
-   &quot;ret63&quot;: -23.1
+   &quot;days&quot;: 4,
+   &quot;rel&quot;: -0.94,
+   &quot;range65&quot;: 19,
+   &quot;ret21&quot;: 11.2,
+   &quot;ret63&quot;: -26.0
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
@@ -133,45 +133,45 @@ after the previous same-side event. Forward returns use the adjusted close 21 an
   }
  },
  &quot;SMH/XLV&quot;: {
-  &quot;SMH/XLV&quot;: &quot;251 of 251&quot;,
-  &quot;PPO (12,26)&quot;: &quot;251 of 251&quot;,
-  &quot;Signal (9)&quot;: &quot;251 of 251&quot;,
-  &quot;20-DMA&quot;: &quot;251 of 251&quot;,
-  &quot;65-DMA&quot;: &quot;251 of 251&quot;,
-  &quot;200-DMA&quot;: &quot;251 of 251&quot;,
+  &quot;SMH/XLV&quot;: &quot;252 of 252&quot;,
+  &quot;PPO (12,26)&quot;: &quot;252 of 252&quot;,
+  &quot;Signal (9)&quot;: &quot;252 of 252&quot;,
+  &quot;20-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;65-DMA&quot;: &quot;252 of 252&quot;,
+  &quot;200-DMA&quot;: &quot;252 of 252&quot;,
   &quot;z-score&quot;: &quot;1255 of 1255 within 0.0015&quot;,
   &quot;page_kpis&quot;: [
    [
     &quot;Trend Regime&quot;,
     &quot;Bearish&quot;,
-    &quot;20D: +7.4% \u00b7 65D: -9.7% \u00b7 200D: -20.2%&quot;
+    &quot;20D: +2.3% \u00b7 65D: -13.7% \u00b7 200D: -24.1%&quot;
    ],
    [
     &quot;Momentum Z (SMH/XLV)&quot;,
-    &quot;-0.66\u03c3&quot;,
-    &quot;Improving (\u25b2 15d) \u00b7 16th pct \u00b7 PPO -1.29%&quot;
+    &quot;-0.62\u03c3&quot;,
+    &quot;Improving (\u25b2 16d) \u00b7 18th pct \u00b7 PPO -1.20%&quot;
    ],
    [
     &quot;65D Range Position&quot;,
-    &quot;23%&quot;,
+    &quot;15%&quot;,
     &quot;Within trailing quarterly H/L&quot;
    ],
    [
     &quot;1M / 3M Return&quot;,
-    &quot;+3.6% / -26.9%&quot;,
-    &quot;Latest: 2.62&quot;
+    &quot;+10.0% / -30.3%&quot;,
+    &quot;Latest: 2.49&quot;
    ]
   ],
   &quot;replica_latest&quot;: {
-   &quot;z&quot;: -0.66,
-   &quot;ppo&quot;: -1.29,
+   &quot;z&quot;: -0.62,
+   &quot;ppo&quot;: -1.2,
    &quot;trend&quot;: &quot;Bearish&quot;,
    &quot;quadrant&quot;: &quot;Improving&quot;,
-   &quot;days&quot;: 15,
+   &quot;days&quot;: 16,
    &quot;rel&quot;: null,
-   &quot;range65&quot;: 23,
-   &quot;ret21&quot;: 3.6,
-   &quot;ret63&quot;: -26.9
+   &quot;range65&quot;: 15,
+   &quot;ret21&quot;: 10.0,
+   &quot;ret63&quot;: -30.3
   },
   &quot;extreme_stats&quot;: {
    &quot;page&quot;: [
