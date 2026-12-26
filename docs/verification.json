@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-25 20:53 ET",
+  "checked_at": "2026-12-25 22:10 ET",
   "result": {
    "residual_series": "501 of 502 common days within 0.0015 (page has 521 days from 2024-11-26, replica has 502 from 2024-12-24)",
    "residual_mismatch_days": [
@@ -132,7 +132,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-25 20:53 ET",
+  "checked_at": "2026-12-25 22:10 ET",
   "result": {
    "dma20_5y": {
     "match": "5509 of 7022 days within 0.0015",
@@ -178,7 +178,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-25 20:53 ET",
+  "checked_at": "2026-12-25 22:10 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -400,37 +400,37 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-25 20:53 ET",
+  "checked_at": "2026-12-25 22:10 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-24",
     "compared_with": "live endpoint",
-    "rows_fully_matching": "21 of 49",
-    "field_match_pct": 59.33,
+    "rows_fully_matching": "32 of 49",
+    "field_match_pct": 79.74,
     "mismatched_rows": [
      [
-      "IBIT",
+      "KRE",
       {
        "z_score": [
-        -2.71,
-        -2.44
+        -1.81,
+        -1.74
        ],
        "days_since_cross": [
-        1,
-        2
+        27,
+        27
        ]
       }
      ],
      [
-      "XOP",
+      "URA",
       {
        "z_score": [
-        -1.54,
-        -1.36
+        -1.36,
+        -0.43
        ],
        "days_since_cross": [
-        1,
-        2
+        2,
+        18
        ]
       }
      ],
@@ -438,25 +438,25 @@
       "XLC",
       {
        "z_score": [
-        1.29,
+        1.49,
         1.54
        ],
        "days_since_cross": [
-        4,
+        5,
         5
        ]
       }
      ],
      [
-      "EEM",
+      "SPLV",
       {
        "z_score": [
-        -1.0,
-        -0.91
+        -0.86,
+        -0.81
        ],
        "days_since_cross": [
-        4,
-        5
+        0,
+        0
        ]
       }
      ],
@@ -464,11 +464,11 @@
       "XLF",
       {
        "z_score": [
-        -0.94,
+        -0.73,
         -0.66
        ],
        "days_since_cross": [
-        1,
+        2,
         1
        ]
       }
@@ -477,11 +477,11 @@
       "OIH",
       {
        "z_score": [
-        -0.86,
+        -0.7,
         -0.53
        ],
        "days_since_cross": [
-        2,
+        3,
         3
        ]
       }
@@ -490,63 +490,11 @@
       "SPY",
       {
        "z_score": [
-        -0.76,
+        -0.51,
         -0.45
        ],
        "days_since_cross": [
-        3,
-        4
-       ]
-      }
-     ],
-     [
-      "USO",
-      {
-       "z_score": [
-        -0.75,
-        -0.72
-       ],
-       "days_since_cross": [
-        3,
-        4
-       ]
-      }
-     ],
-     [
-      "ITA",
-      {
-       "z_score": [
-        0.71,
-        0.87
-       ],
-       "days_since_cross": [
-        2,
-        3
-       ]
-      }
-     ],
-     [
-      "IWM",
-      {
-       "z_score": [
-        -0.66,
-        -0.57
-       ],
-       "days_since_cross": [
-        2,
-        3
-       ]
-      }
-     ],
-     [
-      "EWJ",
-      {
-       "z_score": [
-        -0.61,
-        -0.46
-       ],
-       "days_since_cross": [
-        3,
+        4,
         4
        ]
       }
@@ -555,12 +503,25 @@
       "XLRE",
       {
        "z_score": [
-        0.32,
+        0.49,
         0.64
        ],
        "days_since_cross": [
-        3,
+        4,
         4
+       ]
+      }
+     ],
+     [
+      "SPHB",
+      {
+       "z_score": [
+        0.29,
+        0.3
+       ],
+       "days_since_cross": [
+        6,
+        6
        ]
       }
      ],
@@ -578,41 +539,28 @@
       }
      ],
      [
-      "QQQ",
-      {
-       "z_score": [
-        -0.23,
-        -0.04
-       ],
-       "days_since_cross": [
-        4,
-        5
-       ]
-      }
-     ],
-     [
-      "SPHB",
-      {
-       "z_score": [
-        0.18,
-        0.3
-       ],
-       "days_since_cross": [
-        5,
-        6
-       ]
-      }
-     ],
-     [
       "IHI",
       {
        "z_score": [
-        0.09,
+        0.24,
         0.27
        ],
        "days_since_cross": [
-        0,
+        1,
         1
+       ]
+      }
+     ],
+     [
+      "QQQ",
+      {
+       "z_score": [
+        -0.06,
+        -0.04
+       ],
+       "days_since_cross": [
+        5,
+        5
        ]
       }
      ],
@@ -669,84 +617,6 @@
       }
      ],
      [
-      "SLV",
-      {
-       "z_score": [
-        -1.56,
-        -1.49
-       ],
-       "days_since_cross": [
-        15,
-        16
-       ]
-      }
-     ],
-     [
-      "GLD",
-      {
-       "z_score": [
-        -1.48,
-        -1.45
-       ],
-       "days_since_cross": [
-        14,
-        15
-       ]
-      }
-     ],
-     [
-      "URA",
-      {
-       "z_score": [
-        -0.55,
-        -0.43
-       ],
-       "days_since_cross": [
-        17,
-        18
-       ]
-      }
-     ],
-     [
-      "TAN",
-      {
-       "z_score": [
-        -0.22,
-        -0.14
-       ],
-       "days_since_cross": [
-        15,
-        16
-       ]
-      }
-     ],
-     [
-      "KRE",
-      {
-       "z_score": [
-        -1.92,
-        -1.74
-       ],
-       "days_since_cross": [
-        26,
-        27
-       ]
-      }
-     ],
-     [
-      "SPLV",
-      {
-       "z_score": [
-        -1.1,
-        -0.81
-       ],
-       "days_since_cross": [
-        25,
-        0
-       ]
-      }
-     ],
-     [
       "RSPS",
       {
        "z_score": [
@@ -758,28 +628,15 @@
         25
        ]
       }
-     ],
-     [
-      "XBI",
-      {
-       "z_score": [
-        0.18,
-        0.15
-       ],
-       "days_since_cross": [
-        8,
-        9
-       ]
-      }
      ]
     ],
     "page_counts": {
      "total": 49,
      "peaked": 0,
-     "bottoming": 3,
-     "fresh_turns": 30,
+     "bottoming": 5,
+     "fresh_turns": 31,
      "stretched": 2,
-     "mid_move": 14
+     "mid_move": 11
     }
    },
    "ratios": {
@@ -918,7 +775,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-25 20:54 ET",
+  "checked_at": "2026-12-25 22:10 ET",
   "result": {
    "page_as_of": "2026-12-28",
    "compared_with": "live endpoint",
@@ -940,8 +797,12 @@
      "nav_replica": 21505176.0
     },
     "RSST": {
-     "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2026-12-28"
+     "roots_matching": "33 of 33",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 565692690.0,
+     "nav_replica": 565692690.0
     },
     "AHLT": {
      "roots_matching": "0 of 25",
@@ -1212,8 +1073,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "73 of 103",
-   "match_pct": 70.87
+   "all_funds_roots_matching": "106 of 136",
+   "match_pct": 77.94
   }
  }
 }
