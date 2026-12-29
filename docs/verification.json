@@ -3,7 +3,7 @@
   "error": "'NoneType' object is not subscriptable"
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-28 23:07 ET",
+  "checked_at": "2026-12-28 23:46 ET",
   "result": {
    "residual_series": "499 of 500 common days within 0.0015 (page has 522 days from 2024-11-26, replica has 500 from 2024-12-30)",
    "residual_mismatch_days": [
@@ -132,7 +132,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-28 23:07 ET",
+  "checked_at": "2026-12-28 23:46 ET",
   "result": {
    "dma20_5y": {
     "match": "5510 of 7023 days within 0.0015",
@@ -178,7 +178,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-28 23:07 ET",
+  "checked_at": "2026-12-28 23:46 ET",
   "result": {
    "SMH": {
     "SMH": "251 of 251",
@@ -400,7 +400,7 @@
   }
  },
  "scanner": {
-  "checked_at": "2026-12-28 23:07 ET",
+  "checked_at": "2026-12-28 23:46 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-28",
@@ -749,7 +749,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-28 23:08 ET",
+  "checked_at": "2026-12-28 23:46 ET",
   "result": {
    "page_as_of": "2026-12-28",
    "compared_with": "live endpoint",
