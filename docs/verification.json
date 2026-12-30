@@ -1,43 +1,43 @@
 {
  "vvix-vix": {
-  "checked_at": "2026-12-29 21:16 ET",
+  "checked_at": "2026-12-29 22:33 ET",
   "result": {
    "pivot_algorithm_on_page_series": "5 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
     {
      "case": "1Y/2D/0.15",
      "page": 70,
-     "replica": 69,
-     "common": 68,
-     "match_pct": 95.77
+     "replica": 70,
+     "common": 69,
+     "match_pct": 97.18
     },
     {
      "case": "3M/2D/0.15",
      "page": 16,
-     "replica": 15,
-     "common": 15,
-     "match_pct": 93.75
+     "replica": 16,
+     "common": 16,
+     "match_pct": 100.0
     },
     {
      "case": "6M/2D/0.15",
      "page": 31,
-     "replica": 30,
-     "common": 30,
-     "match_pct": 96.77
+     "replica": 31,
+     "common": 31,
+     "match_pct": 100.0
     },
     {
      "case": "2Y/2D/0.15",
      "page": 112,
-     "replica": 111,
-     "common": 110,
-     "match_pct": 97.35
+     "replica": 112,
+     "common": 111,
+     "match_pct": 98.23
     },
     {
      "case": "1Y/1D/0.08",
      "page": 98,
-     "replica": 98,
+     "replica": 99,
      "common": 97,
-     "match_pct": 97.98
+     "match_pct": 97.0
     },
     {
      "case": "1Y/5D/0.25",
@@ -47,8 +47,8 @@
      "match_pct": 93.33
     }
    ],
-   "daily_vvix_match": "500 of 500 days",
-   "daily_vix_match": "495 of 500 days",
+   "daily_vvix_match": "500 of 501 days",
+   "daily_vix_match": "495 of 501 days",
    "intraday_markers": {
     "page": [
      [
@@ -91,9 +91,9 @@
      "vvix": 78.61
     },
     "replica": {
-     "date": "2026-12-28",
-     "vix": 15.43,
-     "vvix": 78.61
+     "date": "2026-12-29",
+     "vix": 15.55,
+     "vvix": 81.0
     }
    },
    "page_live_headline": {
@@ -104,7 +104,7 @@
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2026-12-29 21:16 ET",
+  "checked_at": "2026-12-29 22:33 ET",
   "result": {
    "residual_series": "499 of 500 common days within 0.0015 (page has 523 days from 2024-11-26, replica has 500 from 2024-12-31)",
    "residual_mismatch_days": [
@@ -192,7 +192,7 @@
    "kpis": {
     "page": {
      "Current Residual": [
-      "-7.14",
+      "-7.08",
       "1th pct \u00b7 \u03b2=7.50"
      ],
      "Bull (\u226598th) 63d Fwd": [
@@ -240,7 +240,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2026-12-29 21:16 ET",
+  "checked_at": "2026-12-29 22:33 ET",
   "result": {
    "dma20_5y": {
     "match": "5511 of 7024 days within 0.0015",
@@ -286,17 +286,17 @@
   }
  },
  "momentum": {
-  "checked_at": "2026-12-29 21:16 ET",
+  "checked_at": "2026-12-29 22:33 ET",
   "result": {
    "SMH": {
-    "SMH": "251 of 251",
+    "SMH": "0 of 251",
     "PPO (12,26)": "251 of 251",
     "Signal (9)": "251 of 251",
-    "20-DMA": "251 of 251",
-    "65-DMA": "251 of 251",
-    "200-DMA": "251 of 251",
+    "20-DMA": "0 of 251",
+    "65-DMA": "0 of 251",
+    "200-DMA": "0 of 251",
     "Rel PPO vs SPX": "251 of 251",
-    "z-score": "1255 of 1255 within 0.0015",
+    "z-score": "1251 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -320,15 +320,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -0.69,
-     "ppo": -1.12,
+     "z": -0.67,
+     "ppo": -1.08,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 7,
-     "rel": -0.99,
-     "range65": 23,
-     "ret21": 7.2,
-     "ret63": -24.5
+     "days": 8,
+     "rel": -1.08,
+     "range65": 19,
+     "ret21": 1.2,
+     "ret63": -26.6
     },
     "extreme_stats": {
      "page": [
@@ -398,13 +398,13 @@
     }
    },
    "SMH/XLV": {
-    "SMH/XLV": "251 of 251",
+    "SMH/XLV": "0 of 251",
     "PPO (12,26)": "251 of 251",
     "Signal (9)": "251 of 251",
-    "20-DMA": "251 of 251",
-    "65-DMA": "251 of 251",
-    "200-DMA": "251 of 251",
-    "z-score": "1255 of 1255 within 0.0015",
+    "20-DMA": "0 of 251",
+    "65-DMA": "0 of 251",
+    "200-DMA": "0 of 251",
+    "z-score": "1254 of 1255 within 0.0015",
     "page_kpis": [
      [
       "Trend Regime",
@@ -428,15 +428,15 @@
      ]
     ],
     "replica_latest": {
-     "z": -0.51,
-     "ppo": -0.92,
+     "z": -0.54,
+     "ppo": -0.99,
      "trend": "Bearish",
      "quadrant": "Improving",
-     "days": 19,
+     "days": 20,
      "rel": null,
-     "range65": 15,
-     "ret21": 8.2,
-     "ret63": -29.0
+     "range65": 12,
+     "ret21": 2.2,
+     "ret63": -31.3
     },
     "extreme_stats": {
      "page": [
@@ -818,7 +818,7 @@
   }
  },
  "cta": {
-  "checked_at": "2026-12-29 21:16 ET",
+  "checked_at": "2026-12-29 22:33 ET",
   "result": {
    "page_as_of": "2026-12-29",
    "compared_with": "live endpoint",

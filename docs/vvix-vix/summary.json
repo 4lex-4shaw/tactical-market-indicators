@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-29",
- "latest_is_live": true,
- "ratio": 5.2211,
- "vix": 15.51,
- "vvix": 80.98,
+ "latest_is_live": false,
+ "ratio": 5.209,
+ "vix": 15.55,
+ "vvix": 81.0,
  "regime": "Tension (5.2 - 6.2)",
  "regime_tone": "accent",
  "position": "Short Stocks / Long VIX",
@@ -43,12 +43,7 @@
    }
   ]
  },
- "live_point": {
-  "date": "2026-12-29",
-  "vix": 15.510000228881836,
-  "vvix": 80.9800033569336,
-  "time": "2026-12-29 15:55 ET"
- },
+ "live_point": null,
  "params": {
   "range": "1Y",
   "pivot_order": 2,
