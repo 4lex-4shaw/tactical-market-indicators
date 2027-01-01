@@ -6,7 +6,7 @@
    "fund": "DBMF",
    "bucket": "replicator",
    "vol_scale_factor": 1.0,
-   "net_assets_usd": 5670000000.0,
+   "net_assets_usd": 5720000000.0,
    "gross_notional_pct": 206.99999999999997,
    "futures_count": 10,
    "unmapped": [],
