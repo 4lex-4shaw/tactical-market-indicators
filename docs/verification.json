@@ -1,6 +1,6 @@
 {
  "vvix-vix": {
-  "checked_at": "2027-01-01 21:14 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "pivot_algorithm_on_page_series": "5 of 6 parameter sets identical",
    "pivot_markers_on_cboe_data": [
@@ -87,7 +87,7 @@
   }
  },
  "vix-oas-residual": {
-  "checked_at": "2027-01-01 21:14 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "residual_series": "501 of 502 common days within 0.0015 (page has 525 days from 2024-11-26, replica has 502 from 2024-12-31)",
    "residual_mismatch_days": [
@@ -223,7 +223,7 @@
   }
  },
  "spx-oscillator": {
-  "checked_at": "2027-01-01 21:14 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "dma20_5y": {
     "match": "5513 of 7026 days within 0.0015",
@@ -269,7 +269,7 @@
   }
  },
  "momentum": {
-  "checked_at": "2027-01-01 21:14 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "SMH": {
     "SMH": "252 of 252",
@@ -491,7 +491,7 @@
   }
  },
  "scanner": {
-  "checked_at": "2027-01-01 21:14 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "macro_etfs": {
     "page_as_of": "2026-12-31",
@@ -723,7 +723,7 @@
   }
  },
  "cta": {
-  "checked_at": "2027-01-01 21:15 ET",
+  "checked_at": "2027-01-01 22:31 ET",
   "result": {
    "page_as_of": "2027-01-04",
    "compared_with": "live endpoint",
@@ -734,7 +734,7 @@
      "mismatches": [],
      "roots_only_in_replica": [],
      "nav_page": 5720000000.0,
-     "nav_replica": 5720000000.0
+     "nav_replica": 5430000000.0
     },
     "HFMF": {
      "roots_matching": "34 of 34",
@@ -745,8 +745,12 @@
      "nav_replica": 21958452.0
     },
     "RSST": {
-     "status": "not compared",
-     "reason": "replica holdings file dated None, page holdings dated 2027-01-04"
+     "roots_matching": "33 of 33",
+     "match_pct": 100.0,
+     "mismatches": [],
+     "roots_only_in_replica": [],
+     "nav_page": 536293350.0,
+     "nav_replica": 536293350.0
     },
     "AHLT": {
      "roots_matching": "0 of 25",
@@ -987,8 +991,8 @@
      -21.48
     ]
    ],
-   "all_funds_roots_matching": "66 of 91",
-   "match_pct": 72.53
+   "all_funds_roots_matching": "99 of 124",
+   "match_pct": 79.84
   }
  }
 }
